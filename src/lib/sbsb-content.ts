@@ -26,13 +26,19 @@ export type StudentClub = {
   name: string;
   description: string;
   icon: StudentClubIcon;
+  category?: string;
+};
+
+export type SbsbOfficeBearer = {
+  role: string;
+  name: string;
+  detail: string;
 };
 
 export const sbsbPageContent = {
   header: {
     title: "SBSB",
-    description:
-      "Sree Balaji Students Board - Empowering Students. Building Leaders.",
+    description: "Sree Balaji Students Board — an organised, accountable student voice in campus life.",
     breadcrumbs: [
       { label: "Home", href: "/" },
       { label: "SBSB", href: "/sbsb" },
@@ -42,256 +48,305 @@ export const sbsbPageContent = {
   charterHref: "/docs/SBSB%20ECO%20System.pdf",
   eyebrow: "Sree Balaji Students Board",
   brand: "SBSB",
-  tagline: "Empowering Students. Building Leaders.",
+  tagline: "Integrity. Inclusiveness. Initiative. Collaboration. Service.",
   title: "Official Charter & Framework",
   description:
-    "The Sree Balaji Students Board (SBSB) functions as a premier student-led organization dedicated to promoting leadership, innovation, creativity, and student welfare. Serving as a crucial bridge between the student body and the institution, SBSB aims to empower students beyond traditional academic boundaries by providing diverse opportunities to develop core leadership skills, explore emerging talents, and actively contribute to the enrichment of campus life.",
+    "The SBSB Charter is the founding document of the student board. It explains why the board exists, who it represents, how it makes decisions and what members can expect from one another. It is the reference point whenever a question arises about roles, responsibilities or fairness. SBSB gives students an organised, accountable voice in campus life — connecting the student community with faculty and management, supporting student-led activities and ensuring that opportunities beyond the classroom are open to everyone.",
+  charterProvisions: {
+    eyebrow: "Key Provisions",
+    title: "What the charter covers",
+    items: [
+      {
+        title: "Membership",
+        detail:
+          "Every enrolled student of SBIST is a member of the student body and may take part in board activities, stand for office and vote, subject to the eligibility conditions set out in the charter.",
+      },
+      {
+        title: "Structure",
+        detail:
+          "The board works through an elected or selected leadership team, supported by committees, clubs and forums, each with a defined scope.",
+      },
+      {
+        title: "Selection of office bearers",
+        detail:
+          "Positions are filled through a transparent process, announced in advance, with clear eligibility criteria and a fair method of voting or selection.",
+      },
+      {
+        title: "Decision making",
+        detail:
+          "Major decisions are taken in board meetings, recorded in minutes and shared with members. Faculty mentors advise but do not replace student judgement.",
+      },
+      {
+        title: "Code of conduct",
+        detail:
+          "All members are expected to act with honesty, respect and inclusiveness, and to follow institutional rules and the law.",
+      },
+      {
+        title: "Finance",
+        detail: "Funds are used only for approved activities, with budgets planned in advance and expenses documented.",
+      },
+      {
+        title: "Accountability and amendments",
+        detail:
+          "Office bearers report their work at regular intervals. The charter may be revised through a defined process involving the board, the student body and the institution.",
+      },
+    ],
+  },
   vision: {
     title: "Vision",
-    text: "To create a vibrant, inclusive, and dynamic student community that nurtures leadership, excellence, and holistic development.",
+    text: "To institutionalize a culture of quality that promotes continuous improvement in teaching–learning, research, innovation, governance, and student support systems, thereby achieving academic excellence and institutional distinction.",
   },
   mission: {
     title: "Mission",
     items: [
-      "Promote student leadership and responsibility.",
-      "Encourage cultural, technical, and sports activities.",
-      "Strengthen student engagement and campus life.",
-      "Provide guidance and support to students.",
-      "Foster innovation, teamwork, and social responsibility.",
-      "Build future leaders with strong values and ethics.",
+      "To develop a structured system for conscious, consistent, and catalytic improvement in academic and administrative performance.",
+      "To internalize quality culture aligned with AICTE and NAAC standards.",
+      "To promote Outcome-Based Education (OBE) and learner-centric methodologies.",
+      "To enhance research productivity and innovation ecosystem.",
+      "To ensure transparency, accountability, and participatory governance.",
     ],
   },
+  guidingValues: ["Integrity", "Inclusiveness", "Initiative", "Collaboration", "Service"],
   pillars: {
-    eyebrow: "Core Areas",
-    title: "Nine core areas of SBSB",
-    description: "The official SBSB framework spans engagement, welfare, leadership, culture, innovation, sports, entrepreneurship, outreach, and career development.",
+    eyebrow: "Nine Core Areas",
+    title: "Focus areas of the board",
+    description:
+      "SBSB organises its work around nine focus areas. Together they cover the academic, creative, physical, social and professional sides of student life.",
     items: [
-      { title: "Student Engagement", detail: "Active participation across campus initiatives" },
-      { title: "Cultural Activities", detail: "Arts, performance and creative expression" },
-      { title: "Entrepreneurship", detail: "Ideas, ventures and startup mindset" },
-      { title: "Student Welfare & Support", detail: "Guidance, care and peer support" },
-      { title: "Technical & Innovation", detail: "Coding, robotics, AI and research" },
-      { title: "Community Outreach", detail: "Service that strengthens society" },
-      { title: "Leadership Development", detail: "Roles that build future leaders" },
-      { title: "Sports and Fitness", detail: "Team spirit, health and competition" },
-      { title: "Career & Skill Dev.", detail: "Skills for professional growth" },
+      {
+        title: "Academic Enrichment",
+        detail:
+          "Study circles, peer mentoring, guest lectures and subject-based competitions that deepen classroom learning.",
+      },
+      {
+        title: "Research & Innovation",
+        detail: "Support for project ideas, paper presentations, hackathons and prototype building.",
+      },
+      {
+        title: "Arts & Culture",
+        detail: "Music, dance, drama, literary activities and celebration of regional and national heritage.",
+      },
+      {
+        title: "Sports & Wellness",
+        detail: "Team and individual sports, fitness drives and awareness of physical and mental well-being.",
+      },
+      {
+        title: "Technology & Digital Skills",
+        detail: "Coding, design, media and emerging technology workshops open to all departments.",
+      },
+      {
+        title: "Community Service",
+        detail: "Outreach programmes, volunteering, blood donation drives and social responsibility campaigns.",
+      },
+      {
+        title: "Career & Entrepreneurship",
+        detail: "Interview preparation, industry interaction, start-up thinking and soft-skill training.",
+      },
+      {
+        title: "Environment & Sustainability",
+        detail: "Campus greening, waste reduction, energy awareness and environmental education.",
+      },
+      {
+        title: "Student Welfare & Voice",
+        detail: "Grievance channels, feedback forums, inclusion initiatives and support for students in need.",
+      },
     ],
   },
   leadership: {
-    eyebrow: "Governance",
+    eyebrow: "Governance and Committees",
     title: "Leadership Team",
-    description: "Student officers and committees that guide welfare, culture, sports and discipline.",
-    roles: [
-      "President",
-      "General Secretary",
-      "Cultural Secretary",
-      "Sports Secretary",
-      "Media & Communications Secretary",
-      "Club Coordinators",
+    description:
+      "SBSB is led by students and guided by faculty. The leadership team sets direction, coordinates the clubs and forums, and answers to the student body and the institution.",
+    structure: [
+      {
+        title: "Faculty Advisory Panel",
+        detail: "Senior faculty who offer guidance, approve major programmes and ensure alignment with institutional policy.",
+      },
+      {
+        title: "Executive Council",
+        detail: "The elected or selected student office bearers who run the board day to day.",
+      },
+      {
+        title: "Core Committees",
+        detail: "Working groups for specific functions such as events, finance, communications and discipline.",
+      },
+      {
+        title: "Club and Forum Coordinators",
+        detail: "Student leaders who manage individual clubs and report to the Executive Council.",
+      },
     ],
-    committees: ["Student Welfare Committee", "Discipline Committee"],
+    officeBearers: [
+      { role: "President", name: "Sanjay K Nair", detail: "BTech, 2nd Year" },
+      { role: "Vice President", name: "Anushree A", detail: "BTech, 1st Year" },
+      { role: "General Secretary", name: "Harish G", detail: "BTech, 2nd Year" },
+      { role: "Treasurer", name: "Jayanthan K M G", detail: "BCA, 1st Year" },
+      { role: "Events Head", name: "Vijayalakshmi", detail: "BTech, 1st Year" },
+      { role: "Communications Head", name: "Shiny A", detail: "BTech, 2nd Year" },
+      { role: "Faculty Coordinator", name: "Mrs. Pounrani N", detail: "Department of Mathematics" },
+    ] satisfies SbsbOfficeBearer[],
+    committees: [
+      "Events and Programming Committee",
+      "Finance and Resources Committee",
+      "Media and Communications Committee",
+      "Student Welfare and Discipline Committee",
+      "Outreach and Community Committee",
+    ],
   },
   clubGroups: {
     eyebrow: "Clubs & Forums",
-    title: "SBSB Clubs & Forums",
-    description: "Cultural, technical and student-life clubs that power campus energy.",
+    title: "Cultural, technical and student life",
+    description:
+      "Clubs and forums are where SBSB's ideas turn into everyday activity. They give students a place to practise a skill, meet people who share an interest and take on responsibility in a supportive setting.",
+    difference: {
+      clubs:
+        "Clubs are interest-based groups with regular meetings and activities, such as music, coding or photography.",
+      forums:
+        "Forums are open discussion platforms around a theme, such as entrepreneurship, women in leadership or social issues, where ideas are debated and acted upon.",
+    },
+    gains: [
+      "Hands-on experience beyond the syllabus",
+      "Leadership and event-management opportunities",
+      "Friendships across departments and years",
+      "Recognition through showcases, competitions and certificates",
+    ],
     items: [
       {
-        title: "Cultural Clubs",
-        items: ["Dance Club", "Music Club", "Drama Club", "Fine Arts Club", "Photography Club"],
+        title: "Cultural",
+        items: ["Music", "Dance", "Drama", "Literary", "Fine arts"],
       },
       {
-        title: "Technical Clubs",
-        items: [
-          "Coding Club",
-          "Robotics Club",
-          "AI & Innovation Club",
-          "Entrepreneurship Cell",
-          "Research Forum",
-        ],
+        title: "Technical",
+        items: ["Programming", "Robotics", "Electronics", "Design", "Innovation"],
       },
       {
         title: "Student Life",
-        items: ["Sports Club", "Literary Club", "Debate Society", "Social Service Club", "Media Club"],
+        items: ["Sports", "Wellness", "Service", "Environment", "Community"],
       },
     ],
   },
   events: {
     eyebrow: "Signature Events",
-    title: "Official Signature Events",
-    description: "Flagship gatherings that define campus energy through the year.",
+    title: "Fest, sports meet and more",
+    description:
+      "Signature events are the highlights of the SBSB calendar. Planned and run by students, they bring the whole campus together and showcase the talent and teamwork behind the board.",
     items: [
       {
         title: "SBSB Fest",
-        detail: "The flagship student festival celebrating talent, culture and community.",
+        detail:
+          "A multi-day celebration of culture, technology and creativity with competitions, performances, workshops and guest appearances.",
         image: "/images/cultural-fest.jpg",
       },
       {
-        title: "Sports Meet",
-        detail: "Campus-wide athletics, team spirit and competitive excellence.",
+        title: "Annual Sports Meet",
+        detail:
+          "Inter-department track, field and team competitions that promote fitness, discipline and healthy rivalry.",
         image: "/images/campus-sports.jpg",
       },
       {
-        title: "Freshers’ Day",
-        detail: "A warm welcome that helps new students find belonging from day one.",
-        image: "/images/freshers-day.jpg",
-      },
-      {
-        title: "Annual Cultural Festival",
-        detail: "Music, dance, drama and fine arts on one vibrant stage.",
-        image: "/images/annual-cultural-fest.jpg",
-      },
-      {
-        title: "Entrepreneurship Summit",
-        detail: "Ideas, mentors and ventures from the Entrepreneurship Cell.",
+        title: "Technical Symposium / Hackathon",
+        detail: "A platform for project exhibitions, coding contests and talks from industry experts.",
         image: "/images/entrepreneur-summit.jpg",
       },
       {
-        title: "Community Programs",
-        detail: "Outreach and service initiatives that give back beyond campus.",
+        title: "Cultural Day / Heritage Day",
+        detail: "A showcase of regional traditions through music, dance, costume and food.",
+        image: "/images/annual-cultural-fest.jpg",
+      },
+      {
+        title: "Community Outreach Drive",
+        detail:
+          "A service-focused event where students work with local communities on health, education or environmental causes.",
         image: "/images/community-programs.jpg",
+      },
+      {
+        title: "Freshers' Welcome",
+        detail: "A friendly introduction to campus life for new students.",
+        image: "/images/freshers-day.jpg",
       },
     ],
   },
   image: "/images/freshers-day.jpg",
-  imageAlt: "SBIST students celebrating Freshers’ Day",
+  imageAlt: "SBIST students celebrating campus life",
   clubs: {
-    eyebrow: "Student Clubs",
-    title: "Explore Our Clubs",
+    eyebrow: "Explore Our Clubs",
+    title: "Find a club to join",
     subtitle:
-      "From fashion and music to coding, robotics, sports and service - find your community under the SBSB ecosystem at SBIST.",
+      "Looking for a place to belong? Browse the clubs below, see what each one does and join the one that matches your interests. You can be part of more than one. No prior experience is needed — enthusiasm is enough.",
+    howToJoin: [
+      "Choose a club that interests you from this page.",
+      "Fill in the joining form or meet the club coordinator.",
+      "Attend the orientation session and start taking part.",
+    ],
     items: [
-          {
-            id: "sports",
-            name: "Sports",
-            description: "Team spirit, fitness and competitive play across indoor and outdoor games.",
-            icon: "sports",
-          },
-          {
-            id: "dance",
-            name: "Dance Club",
-            description: "Classical, contemporary and group dance for stage and celebration.",
-            icon: "dance",
-          },
-          {
-            id: "music",
-            name: "Music",
-            description: "Bands, vocal ensembles and performances that bring rhythm to campus.",
-            icon: "music",
-          },
-          {
-            id: "literature",
-            name: "Literature Club",
-            description: "Reading circles, writing workshops and conversations around ideas that matter.",
-            icon: "literature",
-          },
-          {
-            id: "gaming",
-            name: "Gaming",
-            description: "Esports, strategy sessions and friendly competition for gamers.",
-            icon: "gaming",
-          },
-          {
-            id: "creative-arts-media",
-            name: "Creative Arts & Media",
-            description: "Visual arts, design, photography and campus media projects.",
-            icon: "creative",
-          },
-          {
-            id: "festival",
-            name: "Festival",
-            description: "Planning and celebrating cultural festivals that unite the SBIST community.",
-            icon: "festival",
-          },
-          {
-            id: "women-empowerment",
-            name: "Women Empowerment",
-            description: "Leadership, awareness and initiatives that uplift and support women on campus.",
-            icon: "women",
-          },
-          {
-            id: "movies-dramatics",
-            name: "Movies and Dramatics",
-            description: "Theatre, short films and storytelling that bring characters to life.",
-            icon: "movies",
-          },
-          {
-            id: "fashion",
-            name: "Fashion",
-            description: "Style, design showcases and creative expression on the runway and beyond.",
-            icon: "fashion",
-          },
-          {
-            id: "self-defense",
-            name: "Self Defense Club",
-            description: "Practical training and confidence-building for personal safety.",
-            icon: "defense",
-          },
-          {
-            id: "social",
-            name: "Social Club",
-            description: "Community service, outreach and initiatives that give back.",
-            icon: "social",
-          },
-          {
-            id: "fine-arts",
-            name: "Fine Arts Club",
-            description: "Painting, sketching and visual expression for creative minds on campus.",
-            icon: "finearts",
-          },
-          {
-            id: "photography",
-            name: "Photography Club",
-            description: "Campus stories through the lens - events, portraits and creative shoots.",
-            icon: "photography",
-          },
-          {
-            id: "coding",
-            name: "Coding Club",
-            description: "Programming challenges, hackathons and peer learning for builders.",
-            icon: "coding",
-          },
-          {
-            id: "robotics",
-            name: "Robotics Club",
-            description: "Design, build and compete with robots that turn ideas into motion.",
-            icon: "robotics",
-          },
-          {
-            id: "ai-innovation",
-            name: "AI & Innovation Club",
-            description: "Explore emerging tech, machine learning projects and innovation sprints.",
-            icon: "ai",
-          },
-          {
-            id: "entrepreneurship",
-            name: "Entrepreneurship Cell",
-            description: "Startup mindset, mentorship and ventures that turn campus ideas into action.",
-            icon: "entrepreneurship",
-          },
-          {
-            id: "research-forum",
-            name: "Research Forum",
-            description: "Inquiry, papers and collaborative research beyond the classroom.",
-            icon: "research",
-          },
-          {
-            id: "debate",
-            name: "Debate Society",
-            description: "Argument, analysis and public speaking that sharpen critical thinking.",
-            icon: "debate",
-          },
-          {
-            id: "media",
-            name: "Media Club",
-            description: "Campus journalism, digital content and storytelling for the SBIST community.",
-            icon: "media",
-          },
-        ] satisfies StudentClub[],
+      {
+        id: "music",
+        name: "Music Club",
+        description: "Practise, perform and collaborate at college events.",
+        icon: "music",
+        category: "Cultural",
+      },
+      {
+        id: "dance",
+        name: "Dance Club",
+        description: "Learn classical, folk and contemporary styles.",
+        icon: "dance",
+        category: "Cultural",
+      },
+      {
+        id: "literary",
+        name: "Literary Club",
+        description: "Debate, write, quiz and host open-mic sessions.",
+        icon: "literature",
+        category: "Cultural",
+      },
+      {
+        id: "coding",
+        name: "Coding Club",
+        description: "Build projects, join hackathons and learn new languages.",
+        icon: "coding",
+        category: "Technical",
+      },
+      {
+        id: "robotics",
+        name: "Robotics / Electronics Club",
+        description: "Design and test working models and circuits.",
+        icon: "robotics",
+        category: "Technical",
+      },
+      {
+        id: "photography-media",
+        name: "Photography & Media Club",
+        description: "Capture and edit stories for campus events and social media.",
+        icon: "photography",
+        category: "Cultural / Technical",
+      },
+      {
+        id: "sports",
+        name: "Sports Club",
+        description: "Train with teams and represent the college.",
+        icon: "sports",
+        category: "Student life",
+      },
+      {
+        id: "social-service",
+        name: "Social Service Club",
+        description: "Volunteer for outreach and awareness drives.",
+        icon: "social",
+        category: "Student life",
+      },
+      {
+        id: "eco",
+        name: "Eco Club",
+        description: "Run green-campus and sustainability initiatives.",
+        icon: "festival",
+        category: "Student life",
+      },
+    ] satisfies StudentClub[],
   },
   cta: {
     title: "Join the SBSB community",
-    description: "Explore student clubs, get involved in signature events, or download the official SBSB charter.",
+    description:
+      "Explore student clubs, get involved in signature events, or download the official SBSB charter.",
     primaryLabel: "Explore Student Clubs",
     primaryHref: "/sbsb#clubs",
     secondaryLabel: "Download Charter PDF",

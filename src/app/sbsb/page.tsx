@@ -6,6 +6,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { CTA } from "@/components/sections/CTA";
 import {
+  SbsbCharterProvisionsSection,
   SbsbClubGroupsSection,
   SbsbClubsSection,
   SbsbEventsSection,
@@ -38,6 +39,7 @@ export default function SbsbPage() {
 
       <main>
         <SbsbIntroSection />
+        <SbsbCharterProvisionsSection />
         <SbsbVisionMissionSection />
         <SbsbPillarsSection />
         <SbsbLeadershipSection />
