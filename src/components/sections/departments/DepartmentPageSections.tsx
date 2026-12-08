@@ -173,6 +173,128 @@ function AcademicTopicIcon({ name, className = "h-5 w-5" }: { name: string; clas
           <circle cx="12" cy="12" r="2.5" />
         </svg>
       );
+    case "circuits":
+      return (
+        <svg {...common}>
+          <circle cx="6" cy="6" r="2" />
+          <circle cx="18" cy="6" r="2" />
+          <circle cx="12" cy="18" r="2" />
+          <path d="M8 6h8M6 8v4l6 4M18 8v4l-6 4" />
+        </svg>
+      );
+    case "signals":
+      return (
+        <svg {...common}>
+          <path d="M3 12h3l2-6 3 12 3-8 2 2h5" />
+        </svg>
+      );
+    case "embedded":
+      return (
+        <svg {...common}>
+          <rect x="6" y="6" width="12" height="12" rx="1" />
+          <path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3" />
+        </svg>
+      );
+    case "networks":
+      return (
+        <svg {...common}>
+          <path d="M5 12.55a11 11 0 0114.08 0M8.53 16.11a6 6 0 016.95 0" />
+          <circle cx="12" cy="20" r="1" fill="currentColor" stroke="none" />
+        </svg>
+      );
+    case "mechanical":
+      return (
+        <svg {...common}>
+          <circle cx="12" cy="12" r="3" />
+          <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M16.9 16.9l2.1 2.1M4.9 19.1l2.1-2.1M16.9 7.1l2.1-2.1" />
+        </svg>
+      );
+    case "thermal":
+      return (
+        <svg {...common}>
+          <path d="M12 3v10M9 8h6" />
+          <path d="M10 13a4 4 0 104 0" />
+        </svg>
+      );
+    case "structures":
+      return (
+        <svg {...common}>
+          <path d="M3 21h18M6 21V9l6-4 6 4v12M10 21v-6h4v6" />
+        </svg>
+      );
+    case "surveying":
+      return (
+        <svg {...common}>
+          <path d="M12 3l8 18H4L12 3z" />
+          <path d="M12 10v5M12 17h.01" />
+        </svg>
+      );
+    case "medical":
+      return (
+        <svg {...common}>
+          <path d="M12 5v14M5 12h14" />
+          <rect x="7" y="3" width="10" height="18" rx="2" />
+        </svg>
+      );
+    case "chemistry":
+      return (
+        <svg {...common}>
+          <path d="M9 3h6v7l4 9H5l4-9V3z" />
+        </svg>
+      );
+    case "math":
+      return (
+        <svg {...common}>
+          <path d="M5 7h6M8 5v4M14 7h5M14 11h5M5 15l4 4M9 15l-4 4" />
+        </svg>
+      );
+    case "language":
+      return (
+        <svg {...common}>
+          <path d="M4 5h9v9H4zM13 10h7v9h-7z" />
+          <path d="M7 8h3M7 11h2M16 13h3M16 16h2" />
+        </svg>
+      );
+    case "business":
+      return (
+        <svg {...common}>
+          <rect x="3" y="7" width="18" height="13" rx="2" />
+          <path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2M12 11v4" />
+        </svg>
+      );
+    case "workshop":
+      return (
+        <svg {...common}>
+          <path d="M14.7 6.3a4 4 0 015 5L12 19l-7-7 7.7-5.7z" />
+        </svg>
+      );
+    case "materials":
+      return (
+        <svg {...common}>
+          <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" />
+          <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" />
+        </svg>
+      );
+    case "communication":
+      return (
+        <svg {...common}>
+          <path d="M21 15a4 4 0 01-4 4H8l-5 3V7a4 4 0 014-4h10a4 4 0 014 4z" />
+        </svg>
+      );
+    case "finance":
+      return (
+        <svg {...common}>
+          <rect x="2" y="5" width="20" height="14" rx="2" />
+          <path d="M2 10h20M6 15h2M10 15h4" />
+        </svg>
+      );
+    case "research":
+      return (
+        <svg {...common}>
+          <circle cx="11" cy="11" r="6" />
+          <path d="M20 20l-3.5-3.5" />
+        </svg>
+      );
     default:
       return (
         <svg {...common}>
