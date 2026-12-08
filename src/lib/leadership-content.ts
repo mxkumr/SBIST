@@ -113,7 +113,7 @@ export const leadershipPageContent = {
   },
 };
 
-/** Compact preview used on the About page — Chairman’s Message */
+/** Compact preview used on the About page - Chairman’s Message */
 export const aboutLeaderPreview = {
   eyebrow: "Chairman’s Message",
   title: "DR. J. Srinisha Elamaran",

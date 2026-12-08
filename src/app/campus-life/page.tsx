@@ -5,10 +5,18 @@ import { HashScroll } from "@/components/layout/HashScroll";
 import { Navbar } from "@/components/layout/Navbar";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { CTA } from "@/components/sections/CTA";
-import { CampusLifeIntroSection } from "@/components/sections/campus-life/CampusLifePageSections";
+import {
+  CampusLifeAcademicExperienceSection,
+  CampusLifeAchievementsSection,
+  CampusLifeAmenitiesSection,
+  CampusLifeHorizonEventsSection,
+  CampusLifeIntroSection,
+  CampusLifeStudentInvolvementSection,
+  CampusLifeStudentSupportSection,
+} from "@/components/sections/campus-life/CampusLifePageSections";
 import { CampusFacilitiesSection } from "@/components/sections/campus-life/CampusFacilitiesSection";
 import { CampusLifeGallerySection } from "@/components/sections/campus-life/CampusLifeGallerySection";
-import { campusLifePageContent } from "@/lib/campus-life-content";
+import { campusLifePageContent } from "@/lib/campus-life-content";
 
 export const metadata: Metadata = createPageMetadata({
   title: "Campus Life",
@@ -32,7 +40,13 @@ export default function CampusLifePage() {
 
       <main>
         <CampusLifeIntroSection />
+        <CampusLifeStudentInvolvementSection />
         <CampusFacilitiesSection />
+        <CampusLifeAcademicExperienceSection />
+        <CampusLifeStudentSupportSection />
+        <CampusLifeAmenitiesSection />
+        <CampusLifeAchievementsSection />
+        <CampusLifeHorizonEventsSection />
         <CampusLifeGallerySection />
         <CTA
           title="Ready to Explore Campus?"

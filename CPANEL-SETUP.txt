@@ -7,7 +7,7 @@ Stack:   Next.js 16 (Node.js app - not static HTML)
 Requirements
 ------------
 - cPanel hosting with "Setup Node.js App" (Node 20.x or 22.x LTS)
-- Enough disk space for npm install (~200–400 MB after install)
+- Enough disk space for npm install (~200-400 MB after install)
 - Domain or subdomain pointed at your hosting account
 
 What is in the zip

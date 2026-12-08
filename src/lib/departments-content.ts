@@ -290,7 +290,7 @@ const computerScienceDepartment: DepartmentPageContent = {
   mission: {
     title: "Mission",
     points: [
-      "To provide quality education in computer science through effective teaching–learning practices, Outcome-Based Education (OBE), and learner-centric methodologies.",
+      "To provide quality education in computer science through effective teaching-learning practices, Outcome-Based Education (OBE), and learner-centric methodologies.",
       "To develop strong foundations in programming, computational thinking, problem-solving, and emerging technologies.",
       "To promote research, innovation, and practical skills through projects, internships, workshops, and industry collaborations.",
       "To equip students with professional competencies, entrepreneurial skills, ethical values, and lifelong learning abilities to meet evolving industry requirements.",
@@ -500,7 +500,7 @@ function buildRestDepartments(): DepartmentPageContent[] {
       vision:
         "To develop competent, innovative and ethical electronics and communication engineers who contribute to a connected and sustainable future.",
       missionPoints: [
-        "To provide quality ECE education through effective teaching–learning practices and Outcome-Based Education.",
+        "To provide quality ECE education through effective teaching-learning practices and Outcome-Based Education.",
         "To build strong foundations in electronics, communication systems, signal processing and embedded technologies.",
         "To promote practical skills through laboratories, projects, workshops and industry exposure.",
         "To develop professional competencies, ethical values and lifelong learning abilities among students.",

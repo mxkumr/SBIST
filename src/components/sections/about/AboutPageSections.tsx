@@ -536,7 +536,7 @@ export function AboutMainSection() {
               <DeanMessageCard />
             </ScrollReveal>
 
-            {/* e. Approvals — AICTE & BIHER */}
+            {/* e. Approvals - AICTE & BIHER */}
             <ScrollReveal delay={0.08}>
               <ApprovalsSection />
             </ScrollReveal>

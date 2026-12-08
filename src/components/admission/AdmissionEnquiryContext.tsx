@@ -28,7 +28,7 @@ export function useAdmissionEnquiry() {
   return ctx;
 }
 
-/** Safe hook for optional usage — returns null outside provider */
+/** Safe hook for optional usage - returns null outside provider */
 export function useOptionalAdmissionEnquiry() {
   return useContext(AdmissionEnquiryContext);
 }

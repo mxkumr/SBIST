@@ -47,7 +47,7 @@ export const contactPageContent = {
     addressLines: [
       "Sree Balaji Institute of Science and Technology",
       "No. 7, Works Road, Chromepet,",
-      "Chennai – 600044",
+      "Chennai - 600044",
     ],
     addressHref:
       "https://www.google.com/maps?q=Sree+Balaji+Institute+of+Science+and+Technology@12.954555,80.137863",
@@ -71,8 +71,8 @@ export const contactPageContent = {
   officeHours: {
     title: "Office Hours",
     items: [
-      { day: "Monday – Friday", time: "9:00 AM – 5:00 PM" },
-      { day: "Saturday", time: "9:00 AM – 1:00 PM" },
+      { day: "Monday - Friday", time: "9:00 AM - 5:00 PM" },
+      { day: "Saturday", time: "9:00 AM - 1:00 PM" },
       { day: "Sunday & Public Holidays", time: "Closed" },
     ],
   },
@@ -95,7 +95,7 @@ export const contactPageContent = {
     directionsHref:
       "https://www.google.com/maps/dir/?api=1&destination=12.954555,80.137863+(Sree+Balaji+Institute+of+Science+and+Technology)",
     addressDisplay:
-      "Sree Balaji Institute of Science and Technology, No. 7, Works Road, Chromepet, Chennai – 600044",
+      "Sree Balaji Institute of Science and Technology, No. 7, Works Road, Chromepet, Chennai - 600044",
   },
   departments: {
     eyebrow: "Department Contacts",
@@ -134,7 +134,7 @@ export const contactPageContent = {
 
 /** Keep site-wide contact details in sync */
 export const sbistContact = {
-  address: "No. 7, Works Road, Chromepet, Chennai – 600044",
+  address: "No. 7, Works Road, Chromepet, Chennai - 600044",
   email: "officesbist@gmail.com",
   instituteName: siteConfig.name,
 };

@@ -463,7 +463,7 @@ export const campusLifeContent = {
 };
 
 export const contactContent = {
-  address: "No. 7, Works Road, Chromepet, Chennai – 600044",
+  address: "No. 7, Works Road, Chromepet, Chennai - 600044",
   email: "officesbist@gmail.com",
   phones: ["98400 55185", "91501 35754"] as const,
   admissionEmail: "admissions@sbist.edu.in",
@@ -621,10 +621,10 @@ export type CampusLifeGalleryItem = {
 
 /** Full campus life gallery carousel - all photos from /images/Gallery (excl. *-mobile) */
 export const campusLifeGalleryContent = {
-  eyebrow: "Campus Gallery",
-  title: "Moments Across Campus",
+  eyebrow: "Photo & Video Gallery",
+  title: "Campus facilities and institutional moments",
   description:
-    "Scroll through labs, classrooms, celebrations and everyday life at SBIST.",
+    "Browse academic spaces, laboratories and campus facilities. For student-led event galleries, visit SBSB signature events.",
   items: [
     { src: "/images/Gallery/auditorium.JPG", alt: "SBIST auditorium", label: "Auditorium" },
     { src: "/images/Gallery/civil.jpg", alt: "Civil engineering laboratory", label: "Civil Lab" },

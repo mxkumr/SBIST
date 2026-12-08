@@ -6,6 +6,7 @@ export const BUILT_ROUTES = new Set([
   "/about/approvals/aicte",
   "/about/approvals/biher",
   "/academics",
+  "/academics/academic-calendar",
   "/departments",
   "/contact",
   "/careers",

@@ -1,0 +1,2064 @@
+{
+  "firstYear": [
+    {
+      "date": "07-Sep-26",
+      "event": "Monday Reopening for First year.",
+      "workingDay": "Induction Programme",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "08-Sep-26",
+      "event": "Tuesday",
+      "workingDay": "Induction Programme",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "09-Sep-26",
+      "event": "Wednesday",
+      "workingDay": "Induction Programme",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "10-Sep-26",
+      "event": "Thursday",
+      "workingDay": "Induction Programme",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "11-Sep-26",
+      "event": "Friday",
+      "workingDay": "Induction Programme",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "12-Sep-26",
+      "event": "Saturday",
+      "workingDay": "1",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "13-Sep-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "14-Sep-26",
+      "event": "Monday (Vinayakar Chathurthi)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "15-Sep-26",
+      "event": "Tuesday Commencement of First year class.",
+      "workingDay": "1",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "16-Sep-26",
+      "event": "Wednesday",
+      "workingDay": "2",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "17-Sep-26",
+      "event": "Thursday",
+      "workingDay": "3",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "18-Sep-26",
+      "event": "Friday",
+      "workingDay": "4",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "19-Sep-26",
+      "event": "Saturday - III",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "20-Sep-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "21-Sep-26",
+      "event": "Monday",
+      "workingDay": "5",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "22-Sep-26",
+      "event": "Tuesday",
+      "workingDay": "6",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "23-Sep-26",
+      "event": "Wednesday",
+      "workingDay": "7",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "24-Sep-26",
+      "event": "Thursday",
+      "workingDay": "8",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "25-Sep-26",
+      "event": "Friday",
+      "workingDay": "9",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "26-Sep-26",
+      "event": "Saturday",
+      "workingDay": "10",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "27-Sep-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "28-Sep-26",
+      "event": "Monday",
+      "workingDay": "11",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "29-Sep-26",
+      "event": "Tuesday",
+      "workingDay": "12",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "30-Sep-26",
+      "event": "Wednesday",
+      "workingDay": "13",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "01-Oct-26",
+      "event": "Thursday",
+      "workingDay": "14",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "02-Oct-26",
+      "event": "Friday (Gandhi Jayanthi)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "03-Oct-26",
+      "event": "Saturday - I",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "04-Oct-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "05-Oct-26",
+      "event": "Monday",
+      "workingDay": "Training and Placement class (TPC)",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "06-Oct-26",
+      "event": "Tuesday",
+      "workingDay": "TPC",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "07-Oct-26",
+      "event": "Wednesday",
+      "workingDay": "TPC",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "08-Oct-26",
+      "event": "Thursday",
+      "workingDay": "TPC",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "09-Oct-26",
+      "event": "Friday",
+      "workingDay": "TPC",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "10-Oct-26",
+      "event": "Saturday",
+      "workingDay": "Training and Placement class (TPC)",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "11-Oct-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "12-Oct-26",
+      "event": "Monday",
+      "workingDay": "15",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "13-Oct-26",
+      "event": "Tuesday Completion of unit-I",
+      "workingDay": "16",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "14-Oct-26",
+      "event": "Wednesday",
+      "workingDay": "17",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "15-Oct-26",
+      "event": "Thursday",
+      "workingDay": "18",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "16-Oct-26",
+      "event": "Friday",
+      "workingDay": "19",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "17-Oct-26",
+      "event": "Saturday - III",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "18-Oct-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "19-Oct-26",
+      "event": "Monday (Ayutha Pooja)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "20-Oct-26",
+      "event": "Tuesday (Vijaya Dasami)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "21-Oct-26",
+      "event": "Wednesday",
+      "workingDay": "20",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "22-Oct-26",
+      "event": "Thursday",
+      "workingDay": "21",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "23-Oct-26",
+      "event": "Friday",
+      "workingDay": "22",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "24-Oct-26",
+      "event": "Saturday",
+      "workingDay": "23",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "25-Oct-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "26-Oct-26",
+      "event": "Monday",
+      "workingDay": "24",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "27-Oct-26",
+      "event": "Tuesday",
+      "workingDay": "25",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "28-Oct-26",
+      "event": "Wednesday",
+      "workingDay": "26",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "29-Oct-26",
+      "event": "Thursday",
+      "workingDay": "27",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "30-Oct-26",
+      "event": "Friday",
+      "workingDay": "28",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "31-Oct-26",
+      "event": "Saturday",
+      "workingDay": "29",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "01-Nov-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "02-Nov-26",
+      "event": "Monday",
+      "workingDay": "30",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "03-Nov-26",
+      "event": "Tuesday",
+      "workingDay": "31",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "04-Nov-26",
+      "event": "Wednesday Completion of unit-II",
+      "workingDay": "32",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "05-Nov-26",
+      "event": "Thursday",
+      "workingDay": "33",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "06-Nov-26",
+      "event": "Friday",
+      "workingDay": "34",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "07-Nov-26",
+      "event": "Saturday - I",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "08-Nov-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "09-Nov-26",
+      "event": "Monday (Holiday)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "10-Nov-26",
+      "event": "Tuesday",
+      "workingDay": "35",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "11-Nov-26",
+      "event": "Wednesday",
+      "workingDay": "36",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "12-Nov-26",
+      "event": "Thursday",
+      "workingDay": "37",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "13-Nov-26",
+      "event": "Friday",
+      "workingDay": "38",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "14-Nov-26",
+      "event": "Saturday",
+      "workingDay": "39",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "15-Nov-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "16-Nov-26",
+      "event": "Monday \u2014 CAT1",
+      "workingDay": "40",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "17-Nov-26",
+      "event": "Tuesday \u2014 CAT1",
+      "workingDay": "41",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "18-Nov-26",
+      "event": "Wednesday \u2014 CAT1",
+      "workingDay": "42",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "19-Nov-26",
+      "event": "Thursday \u2014 CAT1",
+      "workingDay": "43",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "20-Nov-26",
+      "event": "Friday \u2014 CAT1",
+      "workingDay": "44",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "21-Nov-26",
+      "event": "Saturday - III",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "22-Nov-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "23-Nov-26",
+      "event": "Monday \u2014 CAT1",
+      "workingDay": "45",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "24-Nov-26",
+      "event": "Tuesday",
+      "workingDay": "46",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "25-Nov-26",
+      "event": "Wednesday",
+      "workingDay": "47",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "26-Nov-26",
+      "event": "Thursday Completion of unit-III",
+      "workingDay": "48",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "27-Nov-26",
+      "event": "Friday",
+      "workingDay": "49",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "28-Nov-26",
+      "event": "Saturday",
+      "workingDay": "50",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "29-Nov-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "30-Nov-26",
+      "event": "Monday",
+      "workingDay": "51",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "01-Dec-26",
+      "event": "Tuesday",
+      "workingDay": "52",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "02-Dec-26",
+      "event": "Wednesday",
+      "workingDay": "53",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "03-Dec-26",
+      "event": "Thursday",
+      "workingDay": "54",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "04-Dec-26",
+      "event": "Friday",
+      "workingDay": "55",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "05-Dec-26",
+      "event": "Saturday - I",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "06-Dec-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "07-Dec-26",
+      "event": "Monday",
+      "workingDay": "56",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "08-Dec-26",
+      "event": "Tuesday",
+      "workingDay": "57",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "09-Dec-26",
+      "event": "Wednesday",
+      "workingDay": "58",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "10-Dec-26",
+      "event": "Thursday",
+      "workingDay": "59",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "11-Dec-26",
+      "event": "Friday",
+      "workingDay": "60",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "12-Dec-26",
+      "event": "Saturday",
+      "workingDay": "61",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "13-Dec-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "14-Dec-26",
+      "event": "Monday",
+      "workingDay": "62",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "15-Dec-26",
+      "event": "Tuesday",
+      "workingDay": "63",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "16-Dec-26",
+      "event": "Wednesday Completion of unit-IV",
+      "workingDay": "64",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "17-Dec-26",
+      "event": "Thursday",
+      "workingDay": "65",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "18-Dec-26",
+      "event": "Friday",
+      "workingDay": "66",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "19-Dec-26",
+      "event": "Saturday - III",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "20-Dec-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "21-Dec-26",
+      "event": "Monday",
+      "workingDay": "67",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "22-Dec-26",
+      "event": "Tuesday",
+      "workingDay": "68",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "23-Dec-26",
+      "event": "Wednesday",
+      "workingDay": "69",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "24-Dec-26",
+      "event": "Thursday",
+      "workingDay": "70",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "25-Dec-26",
+      "event": "Friday (Christmas)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "26-Dec-26",
+      "event": "Saturday",
+      "workingDay": "71",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "27-Dec-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "28-Dec-26",
+      "event": "Monday",
+      "workingDay": "72",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "29-Dec-26",
+      "event": "Tuesday",
+      "workingDay": "73",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "30-Dec-26",
+      "event": "Wednesday",
+      "workingDay": "74",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "31-Dec-26",
+      "event": "Thursday",
+      "workingDay": "75",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "01-Jan-27",
+      "event": "Friday (New Year)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "02-Jan-27",
+      "event": "Saturday - I",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "03-Jan-27",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "04-Jan-27",
+      "event": "Monday",
+      "workingDay": "76",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "05-Jan-27",
+      "event": "Tuesday",
+      "workingDay": "77",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "06-Jan-27",
+      "event": "Wednesday Completion of unit-V",
+      "workingDay": "78",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "07-Jan-27",
+      "event": "Thursday \u2014 CAT2",
+      "workingDay": "79",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "08-Jan-27",
+      "event": "Friday \u2014 CAT2",
+      "workingDay": "80",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "09-Jan-27",
+      "event": "Saturday \u2014 CAT2",
+      "workingDay": "81",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "10-Jan-27",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "11-Jan-27",
+      "event": "Monday \u2014 CAT2",
+      "workingDay": "82",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "12-Jan-27",
+      "event": "Tuesday \u2014 CAT2",
+      "workingDay": "83",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "13-Jan-27",
+      "event": "Wednesday \u2014 CAT2",
+      "workingDay": "84",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "14-Jan-27",
+      "event": "Thursday \u2014 CAT2",
+      "workingDay": "85",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "15-Jan-27",
+      "event": "Friday (Pongal)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "16-Jan-27",
+      "event": "Saturday (Uzhavar Thirunal)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "17-Jan-27",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "18-Jan-27",
+      "event": "Monday \u2014 LAST WORKING DAY",
+      "workingDay": "86",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "19-Jan-27",
+      "event": "Tuesday \u2014 Commencement of End Semester Practical Examination",
+      "workingDay": "87",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "20-Jan-27",
+      "event": "Wednesday \u2014 End Semester Practical Examination",
+      "workingDay": "88",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "21-Jan-27",
+      "event": "Thursday \u2014 End Semester Practical Examination",
+      "workingDay": "89",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "22-Jan-27",
+      "event": "Friday (Thai Poosam)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "23-Jan-27",
+      "event": "Saturday \u2014 End Semester Practical Examination end",
+      "workingDay": "90",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "24-Jan-27",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "25-Jan-27",
+      "event": "Monday \u2014 Commencement of End Semester Theory Examination",
+      "workingDay": "91",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "26-Jan-27",
+      "event": "Tuesday (Republic Day)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "27-Jan-27",
+      "event": "Wednesday \u2014 End Semester Theory Examination",
+      "workingDay": "92",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "28-Jan-27",
+      "event": "Thursday \u2014 End Semester Theory Examination",
+      "workingDay": "93",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "29-Jan-27",
+      "event": "Friday \u2014 End Semester Theory Examination",
+      "workingDay": "94",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "30-Jan-27",
+      "event": "Saturday \u2014 End Semester Theory Examination",
+      "workingDay": "95",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "31-Jan-27",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "01-Feb-27",
+      "event": "Monday \u2014 End Semester Theory Examination",
+      "workingDay": "96",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "02-Feb-27",
+      "event": "Tuesday \u2014 End Semester Theory Examination",
+      "workingDay": "97",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "03-Feb-27",
+      "event": "Wednesday \u2014 End Semester Theory Examination",
+      "workingDay": "98",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "04-Feb-27",
+      "event": "Thursday \u2014 End Semester Theory Examination",
+      "workingDay": "99",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "05-Feb-27",
+      "event": "Friday \u2014 End Semester Theory Examination End",
+      "workingDay": "100",
+      "holiday": false,
+      "highlight": true
+    }
+  ],
+  "secondYear": [
+    {
+      "date": "17-Sep-26",
+      "event": "Thursday Commencement of Second year class.",
+      "workingDay": "1",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "18-Sep-26",
+      "event": "Friday",
+      "workingDay": "2",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "19-Sep-26",
+      "event": "Saturday - III",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "20-Sep-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "21-Sep-26",
+      "event": "Monday",
+      "workingDay": "3",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "22-Sep-26",
+      "event": "Tuesday",
+      "workingDay": "4",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "23-Sep-26",
+      "event": "Wednesday",
+      "workingDay": "5",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "24-Sep-26",
+      "event": "Thursday",
+      "workingDay": "6",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "25-Sep-26",
+      "event": "Friday",
+      "workingDay": "7",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "26-Sep-26",
+      "event": "Saturday",
+      "workingDay": "8",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "27-Sep-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "28-Sep-26",
+      "event": "Monday",
+      "workingDay": "9",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "29-Sep-26",
+      "event": "Tuesday",
+      "workingDay": "10",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "30-Sep-26",
+      "event": "Wednesday",
+      "workingDay": "11",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "01-Oct-26",
+      "event": "Thursday",
+      "workingDay": "12",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "02-Oct-26",
+      "event": "Friday (Gandhi Jayanthi)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "03-Oct-26",
+      "event": "Saturday - I",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "04-Oct-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "05-Oct-26",
+      "event": "Monday",
+      "workingDay": "Training and Placement class (TPC)",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "06-Oct-26",
+      "event": "Tuesday",
+      "workingDay": "TPC",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "07-Oct-26",
+      "event": "Wednesday",
+      "workingDay": "TPC",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "08-Oct-26",
+      "event": "Thursday",
+      "workingDay": "TPC",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "09-Oct-26",
+      "event": "Friday",
+      "workingDay": "TPC",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "10-Oct-26",
+      "event": "Saturday",
+      "workingDay": "Training and Placement class (TPC)",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "11-Oct-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "12-Oct-26",
+      "event": "Monday",
+      "workingDay": "13",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "13-Oct-26",
+      "event": "Tuesday",
+      "workingDay": "14",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "14-Oct-26",
+      "event": "Wednesday",
+      "workingDay": "15",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "15-Oct-26",
+      "event": "Thursday Completion of unit-I",
+      "workingDay": "16",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "16-Oct-26",
+      "event": "Friday",
+      "workingDay": "17",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "17-Oct-26",
+      "event": "Saturday - III",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "18-Oct-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "19-Oct-26",
+      "event": "Monday (Ayutha Pooja)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "20-Oct-26",
+      "event": "Tuesday (Vijaya Dasami)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "21-Oct-26",
+      "event": "Wednesday",
+      "workingDay": "18",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "22-Oct-26",
+      "event": "Thursday",
+      "workingDay": "19",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "23-Oct-26",
+      "event": "Friday",
+      "workingDay": "20",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "24-Oct-26",
+      "event": "Saturday",
+      "workingDay": "21",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "25-Oct-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "26-Oct-26",
+      "event": "Monday",
+      "workingDay": "22",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "27-Oct-26",
+      "event": "Tuesday",
+      "workingDay": "23",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "28-Oct-26",
+      "event": "Wednesday",
+      "workingDay": "24",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "29-Oct-26",
+      "event": "Thursday",
+      "workingDay": "25",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "30-Oct-26",
+      "event": "Friday",
+      "workingDay": "26",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "31-Oct-26",
+      "event": "Saturday",
+      "workingDay": "27",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "01-Nov-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "02-Nov-26",
+      "event": "Monday",
+      "workingDay": "28",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "03-Nov-26",
+      "event": "Tuesday Completion of unit-II",
+      "workingDay": "29",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "04-Nov-26",
+      "event": "Wednesday",
+      "workingDay": "30",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "05-Nov-26",
+      "event": "Thursday",
+      "workingDay": "31",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "06-Nov-26",
+      "event": "Friday",
+      "workingDay": "32",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "07-Nov-26",
+      "event": "Saturday - I",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "08-Nov-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "09-Nov-26",
+      "event": "Monday (Holiday)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "10-Nov-26",
+      "event": "Tuesday",
+      "workingDay": "33",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "11-Nov-26",
+      "event": "Wednesday",
+      "workingDay": "34",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "12-Nov-26",
+      "event": "Thursday",
+      "workingDay": "35",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "13-Nov-26",
+      "event": "Friday",
+      "workingDay": "36",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "14-Nov-26",
+      "event": "Saturday",
+      "workingDay": "37",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "15-Nov-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "16-Nov-26",
+      "event": "Monday \u2014 CAT1",
+      "workingDay": "38",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "17-Nov-26",
+      "event": "Tuesday \u2014 CAT1",
+      "workingDay": "39",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "18-Nov-26",
+      "event": "Wednesday \u2014 CAT1",
+      "workingDay": "40",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "19-Nov-26",
+      "event": "Thursday \u2014 CAT1",
+      "workingDay": "41",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "20-Nov-26",
+      "event": "Friday \u2014 CAT1",
+      "workingDay": "42",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "21-Nov-26",
+      "event": "Saturday - III",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "22-Nov-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "23-Nov-26",
+      "event": "Monday \u2014 CAT1",
+      "workingDay": "43",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "24-Nov-26",
+      "event": "Tuesday",
+      "workingDay": "44",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "25-Nov-26",
+      "event": "Wednesday Completion of unit-III",
+      "workingDay": "45",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "26-Nov-26",
+      "event": "Thursday",
+      "workingDay": "46",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "27-Nov-26",
+      "event": "Friday",
+      "workingDay": "47",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "28-Nov-26",
+      "event": "Saturday",
+      "workingDay": "48",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "29-Nov-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "30-Nov-26",
+      "event": "Monday",
+      "workingDay": "49",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "01-Dec-26",
+      "event": "Tuesday",
+      "workingDay": "50",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "02-Dec-26",
+      "event": "Wednesday",
+      "workingDay": "51",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "03-Dec-26",
+      "event": "Thursday",
+      "workingDay": "52",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "04-Dec-26",
+      "event": "Friday",
+      "workingDay": "53",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "05-Dec-26",
+      "event": "Saturday - I",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "06-Dec-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "07-Dec-26",
+      "event": "Monday",
+      "workingDay": "54",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "08-Dec-26",
+      "event": "Tuesday",
+      "workingDay": "55",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "09-Dec-26",
+      "event": "Wednesday",
+      "workingDay": "56",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "10-Dec-26",
+      "event": "Thursday",
+      "workingDay": "57",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "11-Dec-26",
+      "event": "Friday",
+      "workingDay": "58",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "12-Dec-26",
+      "event": "Saturday",
+      "workingDay": "59",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "13-Dec-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "14-Dec-26",
+      "event": "Monday Completion of unit-IV",
+      "workingDay": "60",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "15-Dec-26",
+      "event": "Tuesday",
+      "workingDay": "61",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "16-Dec-26",
+      "event": "Wednesday",
+      "workingDay": "62",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "17-Dec-26",
+      "event": "Thursday",
+      "workingDay": "63",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "18-Dec-26",
+      "event": "Friday",
+      "workingDay": "64",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "19-Dec-26",
+      "event": "Saturday - III",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "20-Dec-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "21-Dec-26",
+      "event": "Monday",
+      "workingDay": "65",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "22-Dec-26",
+      "event": "Tuesday",
+      "workingDay": "66",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "23-Dec-26",
+      "event": "Wednesday",
+      "workingDay": "67",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "24-Dec-26",
+      "event": "Thursday",
+      "workingDay": "68",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "25-Dec-26",
+      "event": "Friday (Christmas)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "26-Dec-26",
+      "event": "Saturday",
+      "workingDay": "69",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "27-Dec-26",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "28-Dec-26",
+      "event": "Monday",
+      "workingDay": "70",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "29-Dec-26",
+      "event": "Tuesday",
+      "workingDay": "71",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "30-Dec-26",
+      "event": "Wednesday",
+      "workingDay": "72",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "31-Dec-26",
+      "event": "Thursday",
+      "workingDay": "73",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "01-Jan-27",
+      "event": "Friday (New Year)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "02-Jan-27",
+      "event": "Saturday - I",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "03-Jan-27",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "04-Jan-27",
+      "event": "Monday",
+      "workingDay": "74",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "05-Jan-27",
+      "event": "Tuesday",
+      "workingDay": "75",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "06-Jan-27",
+      "event": "Wednesday Completion of unit-V",
+      "workingDay": "76",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "07-Jan-27",
+      "event": "Thursday \u2014 CAT2",
+      "workingDay": "77",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "08-Jan-27",
+      "event": "Friday \u2014 CAT2",
+      "workingDay": "78",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "09-Jan-27",
+      "event": "Saturday \u2014 CAT2",
+      "workingDay": "79",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "10-Jan-27",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "11-Jan-27",
+      "event": "Monday \u2014 CAT2",
+      "workingDay": "80",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "12-Jan-27",
+      "event": "Tuesday \u2014 CAT2",
+      "workingDay": "81",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "13-Jan-27",
+      "event": "Wednesday \u2014 CAT2",
+      "workingDay": "82",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "14-Jan-27",
+      "event": "Thursday \u2014 LAST WORKING DAY",
+      "workingDay": "83",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "15-Jan-27",
+      "event": "Friday (Pongal)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "16-Jan-27",
+      "event": "Saturday (Uzhavar Thirunal)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "17-Jan-27",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "18-Jan-27",
+      "event": "Monday \u2014 Commencement of End Semester Practical Examination",
+      "workingDay": "84",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "19-Jan-27",
+      "event": "Tuesday \u2014 End Semester Practical Examination",
+      "workingDay": "85",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "20-Jan-27",
+      "event": "Wednesday \u2014 End Semester Practical Examination",
+      "workingDay": "86",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "21-Jan-27",
+      "event": "Thursday \u2014 End Semester Practical Examination End",
+      "workingDay": "87",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "22-Jan-27",
+      "event": "Friday (Thai Poosam)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "23-Jan-27",
+      "event": "Saturday",
+      "workingDay": "88",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "24-Jan-27",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "25-Jan-27",
+      "event": "Monday \u2014 Commencement of End Semester Theory Examination",
+      "workingDay": "89",
+      "holiday": false,
+      "highlight": true
+    },
+    {
+      "date": "26-Jan-27",
+      "event": "Tuesday (Republic Day)",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "27-Jan-27",
+      "event": "Wednesday \u2014 End Semester Theory Examination",
+      "workingDay": "90",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "28-Jan-27",
+      "event": "Thursday \u2014 End Semester Theory Examination",
+      "workingDay": "91",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "29-Jan-27",
+      "event": "Friday \u2014 End Semester Theory Examination",
+      "workingDay": "92",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "30-Jan-27",
+      "event": "Saturday \u2014 End Semester Theory Examination",
+      "workingDay": "93",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "31-Jan-27",
+      "event": "Sunday",
+      "workingDay": "Holiday",
+      "holiday": true,
+      "highlight": false
+    },
+    {
+      "date": "01-Feb-27",
+      "event": "Monday \u2014 End Semester Theory Examination",
+      "workingDay": "94",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "02-Feb-27",
+      "event": "Tuesday \u2014 End Semester Theory Examination",
+      "workingDay": "95",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "03-Feb-27",
+      "event": "Wednesday \u2014 End Semester Theory Examination",
+      "workingDay": "96",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "04-Feb-27",
+      "event": "Thursday \u2014 End Semester Theory Examination",
+      "workingDay": "97",
+      "holiday": false,
+      "highlight": false
+    },
+    {
+      "date": "05-Feb-27",
+      "event": "Friday \u2014 End Semester Theory Examination End",
+      "workingDay": "98",
+      "holiday": false,
+      "highlight": true
+    }
+  ]
+}

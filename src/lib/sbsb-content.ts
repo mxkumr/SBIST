@@ -38,7 +38,7 @@ export type SbsbOfficeBearer = {
 export const sbsbPageContent = {
   header: {
     title: "SBSB",
-    description: "Sree Balaji Students Board — an organised, accountable student voice in campus life.",
+    description: "Sree Balaji Students Board - an organised, accountable student voice in campus life.",
     breadcrumbs: [
       { label: "Home", href: "/" },
       { label: "SBSB", href: "/sbsb" },
@@ -51,7 +51,7 @@ export const sbsbPageContent = {
   tagline: "Integrity. Inclusiveness. Initiative. Collaboration. Service.",
   title: "Official Charter & Framework",
   description:
-    "The SBSB Charter is the founding document of the student board. It explains why the board exists, who it represents, how it makes decisions and what members can expect from one another. It is the reference point whenever a question arises about roles, responsibilities or fairness. SBSB gives students an organised, accountable voice in campus life — connecting the student community with faculty and management, supporting student-led activities and ensuring that opportunities beyond the classroom are open to everyone.",
+    "The SBSB Charter is the founding document of the student board. It explains why the board exists, who it represents, how it makes decisions and what members can expect from one another. It is the reference point whenever a question arises about roles, responsibilities or fairness. SBSB gives students an organised, accountable voice in campus life - connecting the student community with faculty and management, supporting student-led activities and ensuring that opportunities beyond the classroom are open to everyone.",
   charterProvisions: {
     eyebrow: "Key Provisions",
     title: "What the charter covers",
@@ -94,7 +94,7 @@ export const sbsbPageContent = {
   },
   vision: {
     title: "Vision",
-    text: "To institutionalize a culture of quality that promotes continuous improvement in teaching–learning, research, innovation, governance, and student support systems, thereby achieving academic excellence and institutional distinction.",
+    text: "To institutionalize a culture of quality that promotes continuous improvement in teaching-learning, research, innovation, governance, and student support systems, thereby achieving academic excellence and institutional distinction.",
   },
   mission: {
     title: "Mission",
@@ -271,7 +271,7 @@ export const sbsbPageContent = {
     eyebrow: "Explore Our Clubs",
     title: "Find a club to join",
     subtitle:
-      "Looking for a place to belong? Browse the clubs below, see what each one does and join the one that matches your interests. You can be part of more than one. No prior experience is needed — enthusiasm is enough.",
+      "Looking for a place to belong? Browse the clubs below, see what each one does and join the one that matches your interests. You can be part of more than one. No prior experience is needed - enthusiasm is enough.",
     howToJoin: [
       "Choose a club that interests you from this page.",
       "Fill in the joining form or meet the club coordinator.",

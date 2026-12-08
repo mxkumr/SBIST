@@ -26,6 +26,11 @@ export const academicsPageContent = {
     links: [
       { label: "Overview", href: "/academics#overview", icon: "programs" as NavIconName },
       { label: "Program Catalogue", href: "/academics#courses", icon: "cse" as NavIconName },
+      {
+        label: "Academic Calendar",
+        href: "/academics/academic-calendar",
+        icon: "events" as NavIconName,
+      },
       { label: "Why Join SBIST", href: "/academics#why-join", icon: "faculty" as NavIconName },
       { label: "Alumni Network", href: "/academics#alumni", icon: "alumni" as NavIconName },
       { label: "Admissions", href: "/academics#admissions", icon: "apply" as NavIconName },

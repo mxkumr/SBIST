@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import {
   motion,
   useReducedMotion,
@@ -228,6 +229,19 @@ function FacilityPanel({
           </li>
         ))}
       </ul>
+      {facility.linkLabel && facility.linkHref ? (
+        <div className="mt-6">
+          <Link
+            href={facility.linkHref}
+            className="inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-accent"
+          >
+            {facility.linkLabel}
+            <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </Link>
+        </div>
+      ) : null}
       <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-muted">
         {String(index + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}
       </p>
