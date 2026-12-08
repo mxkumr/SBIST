@@ -6,6 +6,12 @@ export type DepartmentFaculty = {
   focus: string;
 };
 
+export type OutcomeItem = {
+  code: string;
+  title: string;
+  description: string;
+};
+
 export type DepartmentPageContent = {
   slug: string;
   name: string;
@@ -15,6 +21,7 @@ export type DepartmentPageContent = {
   icon: NavIconName;
   image: string;
   headerDescription: string;
+  tagline?: string;
   overview: {
     eyebrow: string;
     title: string;
@@ -27,36 +34,77 @@ export type DepartmentPageContent = {
   };
   mission: {
     title: string;
-    text: string;
+    text?: string;
+    points?: string[];
   };
   outcomes: {
-    peos: string[];
-    pos: string[];
-    psos: string[];
+    intro?: string;
+    peos: Array<string | OutcomeItem>;
+    pos: Array<string | OutcomeItem>;
+    psos: Array<string | OutcomeItem>;
+  };
+  academicFocus?: {
+    eyebrow: string;
+    title: string;
+    items: { title: string; description: string; icon: string }[];
+  };
+  laboratories?: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    spaces: { title: string; description?: string; image?: string }[];
+  };
+  campusSpaces?: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    spaces: { title: string; description?: string; image: string }[];
   };
   faculties: DepartmentFaculty[];
+  facultyNote?: string;
   activities: { title: string; description: string }[];
-  achievements: { title: string; detail: string }[];
-  eLearning: {
+  activitiesEyebrow?: string;
+  activitiesTitle?: string;
+  achievements?: { title: string; detail: string }[];
+  eLearning?: {
     title: string;
     description: string;
     resources: { label: string; detail: string }[];
   };
   gallery: { src: string; alt: string; label: string }[];
+  galleryEyebrow?: string;
+  galleryTitle?: string;
+  sectionNav?: { label: string; href: string; icon: NavIconName }[];
 };
 
 const sectionNav = [
   { label: "Overview / About", href: "#overview", icon: "about" as NavIconName },
   { label: "Vision & Mission", href: "#vision-mission", icon: "mission" as NavIconName },
-  { label: "PEOs | POs | PSOs", href: "#outcomes", icon: "programs" as NavIconName },
-  // { label: "Faculties", href: "#faculties", icon: "faculty" as NavIconName },
-  { label: "Activities", href: "#activities", icon: "events" as NavIconName },
-  { label: "Academic Achievements", href: "#achievements", icon: "alumni" as NavIconName },
-  { label: "E-Learning", href: "#e-learning", icon: "library" as NavIconName },
+  { label: "PO / PEO / PSO", href: "#outcomes", icon: "programs" as NavIconName },
+  { label: "Academics", href: "#academics", icon: "library" as NavIconName },
+  { label: "Laboratories", href: "#laboratories", icon: "cse" as NavIconName },
+  { label: "Student Development", href: "#activities", icon: "events" as NavIconName },
+  { label: "Faculty", href: "#faculties", icon: "faculty" as NavIconName },
   { label: "Gallery", href: "#gallery", icon: "gallery" as NavIconName },
 ];
 
 export const departmentSectionNav = sectionNav;
+
+export function getDepartmentSectionNav(department: DepartmentPageContent) {
+  if (department.sectionNav) return department.sectionNav;
+
+  return sectionNav.filter((link) => {
+    if (link.href === "#academics") return Boolean(department.academicFocus);
+    if (link.href === "#laboratories") return Boolean(department.laboratories);
+    if (link.href === "#campus") return Boolean(department.campusSpaces);
+    if (link.href === "#faculties") {
+      return Boolean(department.facultyNote) || department.faculties.length > 0;
+    }
+    if (link.href === "#achievements") return Boolean(department.achievements?.length);
+    if (link.href === "#e-learning") return Boolean(department.eLearning);
+    return true;
+  });
+}
 
 function defaultFaculties(dept: string): DepartmentFaculty[] {
   return [
@@ -181,31 +229,228 @@ function buildDepartment(seed: DeptSeed): DepartmentPageContent {
   };
 }
 
+const computerScienceDepartment: DepartmentPageContent = {
+  slug: "computer-science",
+  name: "Computer Science",
+  shortName: "CSE",
+  degree: "B.Tech Computer Science",
+  category: "engineering",
+  icon: "cse",
+  image: "/images/computer-lab.JPG",
+  headerDescription:
+    "Building strong foundations in computing, inspiring curiosity and preparing students to meet tomorrow's technological challenges.",
+  tagline: "Think Beyond. Innovate Today. Shape Tomorrow.",
+  overview: {
+    eyebrow: "About the Department",
+    title: "Learn. Practise. Grow.",
+    paragraphs: [
+      "The Department of Computer Science at Sree Balaji Institute of Science and Technology is committed to providing quality technical education and nurturing capable, creative and responsible computing professionals. The department emphasises programming fundamentals, computational thinking, logical reasoning and problem-solving. Through classroom teaching, practical laboratory sessions, academic mentoring and technical activities, students are encouraged to understand computing concepts and apply their knowledge to meaningful problems.",
+    ],
+    highlights: [],
+  },
+  vision: {
+    title: "Vision",
+    text: "To develop competent, innovative, and ethical computer science professionals through quality education, continuous learning, research, and technological innovation, thereby achieving academic excellence and contributing to societal and technological advancement.",
+  },
+  mission: {
+    title: "Mission",
+    points: [
+      "To provide quality education in computer science through effective teaching–learning practices, Outcome-Based Education (OBE), and learner-centric methodologies.",
+      "To develop strong foundations in programming, computational thinking, problem-solving, and emerging technologies.",
+      "To promote research, innovation, and practical skills through projects, internships, workshops, and industry collaborations.",
+      "To equip students with professional competencies, entrepreneurial skills, ethical values, and lifelong learning abilities to meet evolving industry requirements.",
+      "To foster a culture of continuous improvement, transparency, teamwork, and academic excellence in teaching, learning, research, and departmental activities.",
+    ],
+  },
+  outcomes: {
+    intro:
+      "The Department of Computer Science aims to develop graduates with sound computing knowledge, practical abilities, professional values and the capacity to respond to evolving technologies.",
+    pos: [
+      {
+        code: "PO1",
+        title: "Computing Knowledge",
+        description:
+          "Apply knowledge of mathematics, computing fundamentals and computer science principles to solve problems in computing and related domains.",
+      },
+      {
+        code: "PO2",
+        title: "Problem Analysis",
+        description:
+          "Identify, analyse and formulate computational problems, and develop logical and systematic solutions using appropriate computing methods.",
+      },
+      {
+        code: "PO3",
+        title: "Design and Development",
+        description:
+          "Design, implement and evaluate software-based solutions that meet specified requirements while considering usability, quality and societal needs.",
+      },
+      {
+        code: "PO4",
+        title: "Tools and Technologies",
+        description:
+          "Select and use appropriate programming languages, software tools, platforms and modern technologies to develop and test computing solutions.",
+      },
+      {
+        code: "PO5",
+        title: "Professional Ethics and Lifelong Learning",
+        description:
+          "Demonstrate ethical responsibility, effective communication, teamwork and a commitment to continuous learning and professional development.",
+      },
+    ],
+    peos: [
+      {
+        code: "PEO1",
+        title: "Professional Competence",
+        description:
+          "Graduates will establish successful careers in computer science and information technology by applying strong technical knowledge, programming skills and problem-solving abilities.",
+      },
+      {
+        code: "PEO2",
+        title: "Innovation and Career Growth",
+        description:
+          "Graduates will pursue higher studies, research, entrepreneurship and professional growth by adapting to emerging technologies and industry developments.",
+      },
+      {
+        code: "PEO3",
+        title: "Ethics and Social Responsibility",
+        description:
+          "Graduates will contribute to society as responsible professionals through ethical practices, effective collaboration, communication and lifelong learning.",
+      },
+    ],
+    psos: [
+      {
+        code: "PSO1",
+        title: "Artificial Intelligence and Intelligent Applications",
+        description:
+          "Apply artificial intelligence, machine learning and data-driven techniques to analyse real-world problems and design intelligent computing solutions responsibly.",
+      },
+      {
+        code: "PSO2",
+        title: "Software Development and Computing Systems",
+        description:
+          "Apply programming, data structures, databases, software engineering and computer system concepts to develop, implement and maintain reliable computing applications.",
+      },
+    ],
+  },
+  academicFocus: {
+    eyebrow: "Academic Focus",
+    title: "Strong Foundations in Computer Science",
+    items: [
+      {
+        title: "Programming & Problem Solving",
+        description: "Develop logical thinking and programming proficiency through structured practice.",
+        icon: "programming",
+      },
+      {
+        title: "Data Structures & Algorithms",
+        description: "Understand efficient ways to organise data and solve computational problems.",
+        icon: "algorithms",
+      },
+      {
+        title: "Computer Systems",
+        description: "Explore computer organisation, operating systems and computer networks.",
+        icon: "systems",
+      },
+      {
+        title: "Databases",
+        description: "Learn data organisation, database concepts and information management.",
+        icon: "databases",
+      },
+      {
+        title: "Artificial Intelligence & Machine Learning",
+        description: "Explore intelligent systems, learning algorithms and data-driven methods.",
+        icon: "ai",
+      },
+      {
+        title: "Data Science & Cybersecurity",
+        description: "Discover data analysis, information protection and digital safety concepts.",
+        icon: "security",
+      },
+      {
+        title: "Computer Architecture & Parallel Computing",
+        description: "Understand processor organisation, performance and parallel execution.",
+        icon: "architecture",
+      },
+      {
+        title: "Computer Vision & Language Processing",
+        description: "Explore how computers interpret images and process human language.",
+        icon: "vision",
+      },
+    ],
+  },
+  laboratories: {
+    eyebrow: "Practical Learning",
+    title: "Computer Laboratories & Learning Spaces",
+    description:
+      "Practical sessions help students connect classroom concepts with hands-on experience across dedicated computing laboratories and learning spaces.",
+    spaces: [
+      {
+        title: "Computer Laboratory",
+        description: "Hands-on programming and systems practice.",
+        image: "/images/computer-lab.JPG",
+      },
+      {
+        title: "Computing Workstations",
+        description: "Individual workstations for coursework and projects.",
+        image: "/images/computer.jpg",
+      },
+      {
+        title: "Computer-Based Learning",
+        description: "Guided practice sessions supported by faculty mentoring.",
+        image: "/images/computer2.JPG",
+      },
+      {
+        title: "Laboratory Learning Space",
+        description: "Collaborative spaces for lab work and demonstrations.",
+        image: "/images/electrical.jpg",
+      },
+    ],
+  },
+  faculties: [],
+  facultyNote:
+    "Faculty members guide students through classroom instruction, practical learning and academic mentoring. Approved faculty names, designations, qualifications, photographs and areas of expertise will be listed in this section.",
+  activitiesEyebrow: "Student Development",
+  activitiesTitle: "Learning Beyond the Classroom",
+  activities: [
+    {
+      title: "Coding Practice",
+      description: "Build confidence through programming exercises and problem-solving challenges.",
+    },
+    {
+      title: "Technical Activities",
+      description: "Participate in seminars, workshops, quizzes and knowledge-sharing sessions.",
+    },
+    {
+      title: "Project-Based Learning",
+      description: "Apply classroom knowledge through assignments, mini-projects and demonstrations.",
+    },
+    {
+      title: "Academic Mentoring",
+      description: "Receive guidance to strengthen learning habits, confidence and professional skills.",
+    },
+  ],
+  galleryEyebrow: "Our Campus",
+  galleryTitle: "Our Campus",
+  gallery: [
+    { src: "/images/main-academic-block.jpg", alt: "SBIST main academic block", label: "Main Academic Block" },
+    { src: "/images/Gallery/Classroom3.JPG", alt: "Smart classroom", label: "Smart Classroom" },
+    { src: "/images/Gallery/Classroom.JPG", alt: "Modern lecture classroom", label: "Lecture Hall" },
+    { src: "/images/computer-lab.JPG", alt: "Computer laboratory", label: "College Campus" },
+  ],
+  sectionNav: [
+    { label: "About Department", href: "#overview", icon: "about" },
+    { label: "Vision & Mission", href: "#vision-mission", icon: "mission" },
+    { label: "PO / PEO / PSO", href: "#outcomes", icon: "programs" },
+    { label: "Academics", href: "#academics", icon: "library" },
+    { label: "Laboratories", href: "#laboratories", icon: "cse" },
+    { label: "Our Campus", href: "#gallery", icon: "gallery" },
+    { label: "Student Development", href: "#activities", icon: "events" },
+    { label: "Faculty", href: "#faculties", icon: "faculty" },
+  ],
+};
+
 export const departmentPages: DepartmentPageContent[] = [
-  buildDepartment({
-    slug: "computer-science",
-    name: "Computer Science",
-    shortName: "CSE",
-    degree: "B.Tech Computer Science",
-    category: "engineering",
-    icon: "cse",
-    image: "/images/computer-lab.JPG",
-    overview: [
-      "The Department of Computer Science at SBIST prepares students for software, systems and data-driven careers through a blend of theory and practice.",
-      "With well-equipped computing laboratories and experienced faculty, learners build strong foundations in programming, algorithms, networks and emerging technologies.",
-    ],
-    highlights: ["Programming & software engineering", "Networks and databases", "Project-based learning"],
-    vision:
-      "To be a centre of excellence in computer science education that nurtures innovative, ethical and industry-ready professionals.",
-    mission:
-      "To deliver quality computing education through rigorous academics, modern laboratories, research orientation and continuous mentoring.",
-    gallery: [
-      { src: "/images/Gallery/computer-lab.JPG", alt: "Computer science laboratory", label: "Computing Lab" },
-      { src: "/images/Gallery/computer1.JPG", alt: "Student workstations", label: "Workstations" },
-      { src: "/images/Gallery/computer2.JPG", alt: "Students at terminals", label: "Practice Sessions" },
-      { src: "/images/Gallery/Classroom3.JPG", alt: "Smart classroom", label: "Smart Classroom" },
-    ],
-  }),
+  computerScienceDepartment,
   buildDepartment({
     slug: "electronics-and-communication-engineering",
     name: "Electronics and Communication Engineering",

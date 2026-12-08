@@ -262,6 +262,38 @@ function ContactForm() {
   );
 }
 
+function PhoneList({ phones, stacked = false }: { phones: string[]; stacked?: boolean }) {
+  if (stacked) {
+    return (
+      <ul className="mt-2 space-y-1.5">
+        {phones.map((phone, index) => (
+          <li key={`${phone}-${index}`}>
+            <a
+              href={`tel:${phone.replace(/\s/g, "")}`}
+              className="text-base leading-relaxed text-foreground transition-colors hover:text-primary"
+            >
+              {phone}
+            </a>
+          </li>
+        ))}
+      </ul>
+    );
+  }
+
+  return (
+    <p className="mt-2 text-base leading-relaxed text-foreground">
+      {phones.map((phone, index) => (
+        <span key={`${phone}-${index}`}>
+          {index > 0 ? <span className="text-muted">{"   |   "}</span> : null}
+          <a href={`tel:${phone.replace(/\s/g, "")}`} className="transition-colors hover:text-primary">
+            {phone}
+          </a>
+        </span>
+      ))}
+    </p>
+  );
+}
+
 function ContactMapCard() {
   const { map } = contactPageContent;
 
@@ -271,7 +303,7 @@ function ContactMapCard() {
         <div className="flex flex-col px-6 py-8 lg:px-10 lg:py-10">
           <CardHeaderStrip eyebrow="Campus Location" subtitle={map.description} align="left" />
           <h2 className="mt-6 text-2xl leading-tight text-foreground lg:text-3xl">{map.title}</h2>
-          <p className="mt-5 flex-1 text-[15px] leading-relaxed text-muted">{contactPageContent.details[0]?.value}</p>
+          <p className="mt-5 flex-1 text-[15px] leading-relaxed text-muted">{map.addressDisplay}</p>
           <div className="mt-8">
             <Button href={map.directionsHref} variant="outline" size="lg" target="_blank" rel="noopener noreferrer">
               Get Directions
@@ -294,8 +326,133 @@ function ContactMapCard() {
   );
 }
 
+function CollegeOfficeCard() {
+  const { collegeOffice } = contactPageContent;
+
+  return (
+    <SectionCard>
+      <div id={collegeOffice.id} className="scroll-mt-28">
+        <CardHeaderStrip eyebrow={collegeOffice.eyebrow} subtitle="Administration and general campus support" />
+        <div className="px-6 py-8 lg:px-8 lg:py-10">
+          <h2 className="text-2xl leading-tight text-foreground lg:text-3xl">{collegeOffice.title}</h2>
+          <AccentBar className="group mt-4" />
+
+          <div className="mt-8 space-y-6">
+            <div className="group flex items-start gap-4">
+              <IconBadge icon="map" size="sm" />
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">Address</p>
+                <a
+                  href={collegeOffice.addressHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2 block text-base leading-relaxed text-foreground transition-colors hover:text-primary"
+                >
+                  {collegeOffice.addressLines.map((line) => (
+                    <span key={line} className="block">
+                      {line}
+                    </span>
+                  ))}
+                </a>
+              </div>
+            </div>
+
+            <div className="group flex items-start gap-4">
+              <IconBadge icon="apply" size="sm" />
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">Contacts</p>
+                <PhoneList phones={collegeOffice.phones} />
+              </div>
+            </div>
+
+            <div className="group flex items-start gap-4">
+              <IconBadge icon="apply" size="sm" />
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">Mail</p>
+                <a
+                  href={`mailto:${collegeOffice.email}`}
+                  className="mt-2 block text-base leading-relaxed text-foreground transition-colors hover:text-primary"
+                >
+                  {collegeOffice.email}
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </SectionCard>
+  );
+}
+
+function AdmissionOfficeCard() {
+  const { admissionOffice } = contactPageContent;
+  const admission = useOptionalAdmissionEnquiry();
+
+  return (
+    <SectionCard>
+      <div id={admissionOffice.id} className="scroll-mt-28">
+        <CardHeaderStrip eyebrow={admissionOffice.eyebrow} subtitle="Programme admissions and enrolment support" />
+        <div className="px-6 py-8 lg:px-8 lg:py-10">
+          <h2 className="text-2xl leading-tight text-foreground lg:text-3xl">{admissionOffice.title}</h2>
+          <AccentBar className="group mt-4" />
+
+          <div className="mt-8 space-y-6">
+            <div className="group flex items-start gap-4">
+              <IconBadge icon="programs" size="sm" />
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">Admissions</p>
+                <p className="mt-2 text-sm font-medium text-foreground">{admissionOffice.programsLabel}</p>
+                <ul className="mt-2 space-y-1.5">
+                  {admissionOffice.programs.map((program) => (
+                    <li key={program} className="flex items-start gap-2 text-base leading-relaxed text-muted">
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
+                      {program}
+                    </li>
+                  ))}
+                </ul>
+                {admission ? (
+                  <button
+                    type="button"
+                    onClick={admission.openAdmissionEnquiry}
+                    className="mt-4 inline-flex text-sm font-semibold text-primary transition-colors hover:text-accent"
+                  >
+                    Open admission enquiry form
+                  </button>
+                ) : (
+                  <p className="mt-3 text-sm text-muted">{admissionOffice.formNote}</p>
+                )}
+              </div>
+            </div>
+
+            <div className="group flex items-start gap-4">
+              <IconBadge icon="apply" size="sm" />
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">Contacts</p>
+                <PhoneList phones={admissionOffice.phones} stacked />
+              </div>
+            </div>
+
+            <div className="group flex items-start gap-4">
+              <IconBadge icon="apply" size="sm" />
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">Mail</p>
+                <a
+                  href={`mailto:${admissionOffice.email}`}
+                  className="mt-2 block text-base leading-relaxed text-foreground transition-colors hover:text-primary"
+                >
+                  {admissionOffice.email}
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </SectionCard>
+  );
+}
+
 export function ContactMainSection() {
-  const { intro, details, officeHours, social } = contactPageContent;
+  const { intro, officeHours, social } = contactPageContent;
   const socialEntries = getSocialEntries();
 
   return (
@@ -321,52 +478,19 @@ export function ContactMainSection() {
               </SectionCard>
             </ScrollReveal>
 
-            <StaggerContainer className="grid gap-6 sm:grid-cols-2" stagger={0.08}>
-              {details.map((detail) => (
-                <StaggerItem key={detail.label}>
-                  <SectionCard className="group motion-lift h-full">
-                    <div className="px-6 py-8 lg:px-8">
-                      <IconBadge icon={detail.icon} size="md" />
-                      <p className="mt-5 text-xs font-semibold uppercase tracking-[0.14em] text-accent">
-                        {detail.label}
-                      </p>
-                      {"phones" in detail && detail.phones ? (
-                        <p className="mt-2 text-base leading-relaxed text-foreground">
-                          {detail.phones.map((phone, index) => (
-                            <span key={phone}>
-                              {index > 0 ? ", " : ""}
-                              <a
-                                href={`tel:${phone.replace(/\s/g, "")}`}
-                                className="transition-colors hover:text-primary"
-                              >
-                                {phone}
-                              </a>
-                            </span>
-                          ))}
-                        </p>
-                      ) : detail.href ? (
-                        <a
-                          href={detail.href}
-                          target={detail.label === "Location" ? "_blank" : undefined}
-                          rel={detail.label === "Location" ? "noopener noreferrer" : undefined}
-                          className="mt-2 block text-base leading-relaxed text-foreground transition-colors hover:text-primary"
-                        >
-                          {detail.value}
-                        </a>
-                      ) : (
-                        <p className="mt-2 text-base leading-relaxed text-foreground">{detail.value}</p>
-                      )}
-                    </div>
-                  </SectionCard>
-                </StaggerItem>
-              ))}
-            </StaggerContainer>
+            <ScrollReveal delay={0.08}>
+              <CollegeOfficeCard />
+            </ScrollReveal>
 
             <ScrollReveal delay={0.1}>
-              <ContactMapCard />
+              <AdmissionOfficeCard />
             </ScrollReveal>
 
             <ScrollReveal delay={0.12}>
+              <ContactMapCard />
+            </ScrollReveal>
+
+            <ScrollReveal delay={0.14}>
               <SectionCard className="h-full">
                 <div className="px-6 py-8 lg:px-8">
                   <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">

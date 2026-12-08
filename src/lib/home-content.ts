@@ -463,9 +463,17 @@ export const campusLifeContent = {
 };
 
 export const contactContent = {
-  address: "No. 7 Works Road, Chromepet, Chennai - 600 044",
+  address: "No. 7, Works Road, Chromepet, Chennai – 600044",
   email: "officesbist@gmail.com",
-  phones: ["+91 9150135754", "+91 9840055185"] as const,
+  phones: ["98400 55185", "91501 35754"] as const,
+  admissionEmail: "admissions@sbist.edu.in",
+  admissionPhones: [
+    "98400 55185",
+    "91501 35754",
+    "93613 37218",
+    "93613 37267",
+    "63856 01883",
+  ] as const,
 };
 
 export const foundersNoteContent = {

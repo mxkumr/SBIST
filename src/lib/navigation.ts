@@ -381,8 +381,8 @@ export const siteConfig = {
   biherLogo: "/images/biher-logo.svg",
   biherName: "Bharath Institute of Higher Education and Research",
   email: "officesbist@gmail.com",
-  phone: "+91 9150135754",
-  phones: ["+91 9150135754", "+91 9840055185"] as const,
+  phone: "91501 35754",
+  phones: ["98400 55185", "91501 35754"] as const,
   address: "No. 7 Works Road, Chromepet, Chennai - 600 044",
   social: {
     facebook: "https://www.facebook.com/profile.php?id=61592126405933",

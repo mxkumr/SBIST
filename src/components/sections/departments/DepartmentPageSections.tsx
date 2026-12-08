@@ -7,10 +7,15 @@ import { NavIcon } from "@/components/layout/NavIcons";
 import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/motion/ScrollAnimations";
 import {
   departmentPages,
-  departmentSectionNav,
+  getDepartmentSectionNav,
   type DepartmentPageContent,
+  type OutcomeItem,
 } from "@/lib/departments-content";
 import type { NavIconName } from "@/lib/navigation";
+
+function isOutcomeItem(item: string | OutcomeItem): item is OutcomeItem {
+  return typeof item === "object" && item !== null && "code" in item;
+}
 
 function MortarboardIcon({ className = "h-5 w-5 shrink-0 text-accent" }: { className?: string }) {
   return (
@@ -93,6 +98,91 @@ function AccentBar({ className = "" }: { className?: string }) {
   );
 }
 
+function AcademicTopicIcon({ name, className = "h-5 w-5" }: { name: string; className?: string }) {
+  const common = {
+    className,
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: 1.75,
+    strokeLinecap: "round" as const,
+    strokeLinejoin: "round" as const,
+    "aria-hidden": true,
+  };
+
+  switch (name) {
+    case "programming":
+      return (
+        <svg {...common}>
+          <path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 5l-2 14" />
+        </svg>
+      );
+    case "algorithms":
+      return (
+        <svg {...common}>
+          <circle cx="6" cy="6" r="2.5" />
+          <circle cx="18" cy="6" r="2.5" />
+          <circle cx="12" cy="18" r="2.5" />
+          <path d="M8 7.5l2.5 8M16 7.5l-2.5 8M8.5 6h7" />
+        </svg>
+      );
+    case "systems":
+      return (
+        <svg {...common}>
+          <rect x="3" y="4" width="18" height="12" rx="2" />
+          <path d="M8 20h8M12 16v4M7 8h4M7 11h8" />
+        </svg>
+      );
+    case "databases":
+      return (
+        <svg {...common}>
+          <ellipse cx="12" cy="6" rx="7" ry="3" />
+          <path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6" />
+          <path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6" />
+        </svg>
+      );
+    case "ai":
+      return (
+        <svg {...common}>
+          <rect x="8" y="8" width="8" height="10" rx="2" />
+          <circle cx="10.5" cy="12" r="1" fill="currentColor" stroke="none" />
+          <circle cx="13.5" cy="12" r="1" fill="currentColor" stroke="none" />
+          <path d="M10 15h4M12 4v4M9 5H7M15 5h2M6 11H4M20 11h-2M6 16H4M20 16h-2" />
+        </svg>
+      );
+    case "security":
+      return (
+        <svg {...common}>
+          <path d="M12 3l8 4v5c0 4.5-3.2 8.2-8 9-4.8-.8-8-4.5-8-9V7l8-4z" />
+          <path d="M9.5 12l1.8 1.8L15 10" />
+        </svg>
+      );
+    case "architecture":
+      return (
+        <svg {...common}>
+          <rect x="4" y="4" width="7" height="7" rx="1" />
+          <rect x="13" y="4" width="7" height="7" rx="1" />
+          <rect x="4" y="13" width="7" height="7" rx="1" />
+          <rect x="13" y="13" width="7" height="7" rx="1" />
+        </svg>
+      );
+    case "vision":
+      return (
+        <svg {...common}>
+          <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z" />
+          <circle cx="12" cy="12" r="2.5" />
+        </svg>
+      );
+    default:
+      return (
+        <svg {...common}>
+          <rect x="2" y="4" width="20" height="14" rx="2" />
+          <path d="M8 20h8M12 18v2" />
+        </svg>
+      );
+  }
+}
+
 function DepartmentSidebar({ department }: { department: DepartmentPageContent }) {
   return (
     <aside className="hidden lg:sticky lg:top-28 lg:block lg:self-start">
@@ -100,7 +190,7 @@ function DepartmentSidebar({ department }: { department: DepartmentPageContent }
         <CardHeaderStrip eyebrow="On This Page" subtitle={department.shortName} />
         <nav aria-label={`${department.name} sections`}>
           <ul className="divide-y divide-border">
-            {departmentSectionNav.map((link) => (
+            {getDepartmentSectionNav(department).map((link) => (
               <li key={link.href}>
                 <a
                   href={link.href}
@@ -204,17 +294,90 @@ export function DepartmentsIndexSection() {
   );
 }
 
+function OutcomeList({
+  title,
+  items,
+  accent = false,
+  layout = "grid",
+}: {
+  title: string;
+  items: Array<string | OutcomeItem>;
+  accent?: boolean;
+  layout?: "grid" | "stack";
+}) {
+  const hasStructuredItems = items.some(isOutcomeItem);
+
+  return (
+    <div>
+      <h3 className="text-xl font-semibold text-primary">{title}</h3>
+      <ul
+        className={
+          hasStructuredItems && layout === "grid"
+            ? "mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-3"
+            : "mt-4 space-y-4"
+        }
+      >
+        {items.map((item, index) => {
+          if (isOutcomeItem(item)) {
+            return (
+              <li
+                key={item.code}
+                className="flex h-full flex-col rounded-xl border border-border bg-surface/40 px-4 py-4"
+              >
+                <div className="flex items-start gap-3">
+                  <span
+                    className={`mt-0.5 flex h-8 shrink-0 items-center justify-center rounded-full px-2.5 text-[11px] font-bold ${
+                      accent ? "bg-accent/15 text-accent" : "bg-primary/10 text-primary"
+                    }`}
+                  >
+                    {item.code}
+                  </span>
+                  <div>
+                    <p className="font-semibold text-foreground">{item.title}</p>
+                    <p className="mt-1 text-[15px] leading-relaxed text-muted">{item.description}</p>
+                  </div>
+                </div>
+              </li>
+            );
+          }
+
+          return (
+            <li key={item} className="flex gap-3 text-[15px] leading-relaxed text-muted">
+              <span
+                className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
+                  accent ? "bg-accent/15 text-accent" : "bg-primary/10 text-primary"
+                }`}
+              >
+                {index + 1}
+              </span>
+              <span>{item}</span>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
 export function DepartmentMainSection({ department }: { department: DepartmentPageContent }) {
   const {
     overview,
     vision,
     mission,
     outcomes,
-    // faculties,
+    academicFocus,
+    laboratories,
+    faculties,
+    facultyNote,
     activities,
+    activitiesEyebrow,
+    activitiesTitle,
     achievements,
     eLearning,
     gallery,
+    galleryEyebrow,
+    galleryTitle,
+    tagline,
   } = department;
 
   return (
@@ -226,27 +389,31 @@ export function DepartmentMainSection({ department }: { department: DepartmentPa
           </ScrollReveal>
 
           <div className="min-w-0 space-y-8">
-            {/* Overview / About */}
             <ScrollReveal>
               <SectionCard id="overview">
                 <CardHeaderStrip eyebrow={overview.eyebrow} subtitle={department.degree} />
                 <div className="px-6 py-8 lg:px-8 lg:py-10">
                   <h2 className="text-3xl leading-tight text-foreground lg:text-[2.25rem]">{overview.title}</h2>
+                  {tagline && (
+                    <p className="mt-3 text-sm font-semibold uppercase tracking-[0.12em] text-accent">{tagline}</p>
+                  )}
                   <div className="mt-6 space-y-4 text-justify text-[15px] leading-relaxed text-muted">
                     {overview.paragraphs.map((paragraph) => (
                       <p key={paragraph.slice(0, 48)}>{paragraph}</p>
                     ))}
                   </div>
-                  <ul className="mt-8 grid gap-3 sm:grid-cols-3">
-                    {overview.highlights.map((item) => (
-                      <li
-                        key={item}
-                        className="rounded-xl border border-border bg-surface/50 px-4 py-3 text-sm font-medium text-foreground"
-                      >
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
+                  {overview.highlights.length > 0 && (
+                    <ul className="mt-8 grid gap-3 sm:grid-cols-3">
+                      {overview.highlights.map((item) => (
+                        <li
+                          key={item}
+                          className="rounded-xl border border-border bg-surface/50 px-4 py-3 text-sm font-medium text-foreground"
+                        >
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                   <div className="relative mt-8 aspect-[21/9] overflow-hidden rounded-xl border border-border">
                     <Image
                       src={department.image}
@@ -263,20 +430,39 @@ export function DepartmentMainSection({ department }: { department: DepartmentPa
               </SectionCard>
             </ScrollReveal>
 
-            {/* Vision & Mission */}
             <ScrollReveal>
               <div id="vision-mission" className="scroll-mt-28">
                 <SectionCard>
-                  <CardHeaderStrip eyebrow="Vision & Mission" subtitle="Purpose that guides the department" />
-                  <div className="grid lg:grid-cols-2">
-                    <div className="border-b border-border px-6 py-8 lg:border-b-0 lg:border-r lg:px-8 lg:py-10">
+                  <CardHeaderStrip
+                    eyebrow="Vision & Mission"
+                    subtitle={`Purpose and commitments that guide the Department of ${department.name}.`}
+                  />
+                  <div className={`grid ${mission.points?.length ? "" : "lg:grid-cols-2"}`}>
+                    <div
+                      className={`border-b border-border px-6 py-8 lg:px-8 lg:py-10 ${
+                        mission.points?.length ? "" : "lg:border-b-0 lg:border-r"
+                      }`}
+                    >
                       <h3 className="text-2xl text-foreground">{vision.title}</h3>
                       <p className="mt-4 text-[15px] leading-relaxed text-muted">{vision.text}</p>
                       <AccentBar className="mt-6" />
                     </div>
                     <div className="px-6 py-8 lg:px-8 lg:py-10">
                       <h3 className="text-2xl text-foreground">{mission.title}</h3>
-                      <p className="mt-4 text-[15px] leading-relaxed text-muted">{mission.text}</p>
+                      {mission.points?.length ? (
+                        <ul className="mt-4 space-y-3">
+                          {mission.points.map((point, index) => (
+                            <li key={point} className="flex gap-3 text-[15px] leading-relaxed text-muted">
+                              <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent/15 text-xs font-bold text-accent">
+                                {index + 1}
+                              </span>
+                              <span>{point}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      ) : (
+                        <p className="mt-4 text-[15px] leading-relaxed text-muted">{mission.text}</p>
+                      )}
                       <AccentBar className="mt-6" />
                     </div>
                   </div>
@@ -284,158 +470,108 @@ export function DepartmentMainSection({ department }: { department: DepartmentPa
               </div>
             </ScrollReveal>
 
-            {/* PEOs | POs | PSOs */}
             <ScrollReveal>
               <SectionCard id="outcomes">
-                <CardHeaderStrip eyebrow="PEOs | POs | PSOs" subtitle="Programme educational and specific outcomes" />
-                <div className="space-y-8 px-6 py-8 lg:px-8 lg:py-10">
-                  <div>
-                    <h3 className="text-xl font-semibold text-primary">Programme Educational Objectives (PEOs)</h3>
-                    <ul className="mt-4 space-y-3">
-                      {outcomes.peos.map((item, index) => (
-                        <li key={item} className="flex gap-3 text-[15px] leading-relaxed text-muted">
-                          <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent/15 text-xs font-bold text-accent">
-                            {index + 1}
-                          </span>
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-semibold text-primary">Programme Outcomes (POs)</h3>
-                    <ul className="mt-4 space-y-3">
-                      {outcomes.pos.map((item, index) => (
-                        <li key={item} className="flex gap-3 text-[15px] leading-relaxed text-muted">
-                          <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/10 text-xs font-bold text-primary">
-                            {index + 1}
-                          </span>
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-semibold text-primary">Programme Specific Outcomes (PSOs)</h3>
-                    <ul className="mt-4 space-y-3">
-                      {outcomes.psos.map((item, index) => (
-                        <li key={item} className="flex gap-3 text-[15px] leading-relaxed text-muted">
-                          <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent/15 text-xs font-bold text-accent">
-                            {index + 1}
-                          </span>
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
-              </SectionCard>
-            </ScrollReveal>
-
-            {/* Faculties — temporarily hidden
-            <ScrollReveal>
-              <SectionCard id="faculties">
-                <CardHeaderStrip eyebrow="Faculties" subtitle="Six faculty profiles supporting teaching and mentoring" />
-                <div className="px-6 py-8 lg:px-8 lg:py-10">
-                  <h2 className="text-3xl leading-tight text-foreground">Our Faculty</h2>
-                  <StaggerContainer className="mt-8 grid gap-4 sm:grid-cols-2" stagger={0.04}>
-                    {faculties.map((faculty) => (
-                      <StaggerItem key={faculty.name}>
-                        <div className="group h-full rounded-xl border border-border bg-surface/40 p-5 transition-colors hover:border-primary/20 hover:bg-white">
-                          <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-sm font-bold text-primary">
-                            {faculty.name
-                              .split(" ")
-                              .slice(-2)
-                              .map((part) => part[0])
-                              .join("")}
-                          </div>
-                          <h3 className="mt-4 text-base font-semibold text-foreground">{faculty.name}</h3>
-                          <p className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-accent">
-                            {faculty.role}
-                          </p>
-                          <p className="mt-3 text-sm leading-relaxed text-muted">{faculty.focus}</p>
-                        </div>
-                      </StaggerItem>
-                    ))}
-                  </StaggerContainer>
-                </div>
-              </SectionCard>
-            </ScrollReveal>
-            */}
-
-            {/* Activities */}
-            <ScrollReveal>
-              <SectionCard id="activities">
-                <CardHeaderStrip eyebrow="Activities" subtitle="Department events that enrich student learning" />
-                <div className="px-6 py-8 lg:px-8 lg:py-10">
-                  <h2 className="text-3xl leading-tight text-foreground">Department Activities</h2>
-                  <div className="mt-8 grid gap-4 sm:grid-cols-2">
-                    {activities.map((activity) => (
-                      <div key={activity.title} className="rounded-xl border border-border p-5">
-                        <h3 className="text-base font-semibold text-primary">{activity.title}</h3>
-                        <p className="mt-2 text-sm leading-relaxed text-muted">{activity.description}</p>
-                        <AccentBar className="mt-4" />
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </SectionCard>
-            </ScrollReveal>
-
-            {/* Academic Achievements */}
-            <ScrollReveal>
-              <SectionCard id="achievements">
                 <CardHeaderStrip
-                  eyebrow="Academic Achievements"
-                  subtitle="Highlights of academic performance and recognition"
+                  eyebrow="PO / PEO / PSO"
+                  subtitle="Programme Outcomes, Programme Educational Objectives & Programme Specific Outcomes"
                 />
-                <div className="px-6 py-8 lg:px-8 lg:py-10">
-                  <h2 className="text-3xl leading-tight text-foreground">Achievements</h2>
-                  <ul className="mt-8 space-y-4">
-                    {achievements.map((item, index) => (
-                      <li
-                        key={item.title}
-                        className="flex gap-4 rounded-xl border border-border bg-surface/40 px-5 py-4"
-                      >
-                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">
-                          {String(index + 1).padStart(2, "0")}
-                        </span>
-                        <div>
-                          <h3 className="font-semibold text-foreground">{item.title}</h3>
-                          <p className="mt-1 text-sm leading-relaxed text-muted">{item.detail}</p>
+                <div className="space-y-8 px-6 py-8 lg:px-8 lg:py-10">
+                  {outcomes.intro && (
+                    <p className="text-[15px] leading-relaxed text-muted">{outcomes.intro}</p>
+                  )}
+                  <OutcomeList title="Programme Outcomes (POs)" items={outcomes.pos} layout="stack" />
+                  <OutcomeList
+                    title="Programme Educational Objectives (PEOs)"
+                    items={outcomes.peos}
+                    accent
+                    layout="grid"
+                  />
+                  <OutcomeList
+                    title="Programme Specific Outcomes (PSOs)"
+                    items={outcomes.psos}
+                    accent
+                    layout="stack"
+                  />
+                </div>
+              </SectionCard>
+            </ScrollReveal>
+
+            {academicFocus && (
+              <ScrollReveal>
+                <SectionCard id="academics">
+                  <CardHeaderStrip eyebrow={academicFocus.eyebrow} subtitle="Core areas that shape the curriculum" />
+                  <div className="px-6 py-8 lg:px-8 lg:py-10">
+                    <h2 className="text-3xl leading-tight text-foreground">{academicFocus.title}</h2>
+                    <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+                      {academicFocus.items.map((item) => (
+                        <div key={item.title} className="group flex h-full flex-col rounded-xl border border-border p-5">
+                          <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary/5 text-primary ring-1 ring-primary/10 transition-all duration-300 group-hover:bg-primary group-hover:text-white">
+                            <AcademicTopicIcon name={item.icon} />
+                          </span>
+                          <h3 className="mt-4 text-base font-semibold text-primary">{item.title}</h3>
+                          <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{item.description}</p>
+                          <AccentBar className="mt-4" />
                         </div>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </SectionCard>
-            </ScrollReveal>
-
-            {/* E-Learning */}
-            <ScrollReveal>
-              <SectionCard id="e-learning">
-                <CardHeaderStrip eyebrow="E-Learning" subtitle={eLearning.description} />
-                <div className="px-6 py-8 lg:px-8 lg:py-10">
-                  <h2 className="text-3xl leading-tight text-foreground">{eLearning.title}</h2>
-                  <div className="mt-8 grid gap-4 sm:grid-cols-2">
-                    {eLearning.resources.map((resource) => (
-                      <div key={resource.label} className="rounded-xl border border-border p-5">
-                        <IconBadge icon="library" size="sm" />
-                        <h3 className="mt-4 text-base font-semibold text-foreground">{resource.label}</h3>
-                        <p className="mt-2 text-sm leading-relaxed text-muted">{resource.detail}</p>
-                      </div>
-                    ))}
+                      ))}
+                    </div>
                   </div>
-                </div>
-              </SectionCard>
-            </ScrollReveal>
+                </SectionCard>
+              </ScrollReveal>
+            )}
 
-            {/* Gallery */}
+            {laboratories && (
+              <ScrollReveal>
+                <SectionCard id="laboratories">
+                  <CardHeaderStrip eyebrow={laboratories.eyebrow} subtitle={laboratories.description} />
+                  <div className="px-6 py-8 lg:px-8 lg:py-10">
+                    <h2 className="text-3xl leading-tight text-foreground">{laboratories.title}</h2>
+                    <div className="mt-8 grid gap-4 sm:grid-cols-2">
+                      {laboratories.spaces.map((space) => (
+                        <div
+                          key={space.title}
+                          className="overflow-hidden rounded-xl border border-border bg-surface/40"
+                        >
+                          {space.image ? (
+                            <div className="relative aspect-[16/10] overflow-hidden border-b border-border">
+                              <Image
+                                src={space.image}
+                                alt={space.title}
+                                fill
+                                quality={85}
+                                className="object-cover"
+                                sizes="(max-width: 768px) 100vw, 35vw"
+                              />
+                            </div>
+                          ) : (
+                            <div className="px-5 pt-5">
+                              <IconBadge icon="cse" size="sm" />
+                            </div>
+                          )}
+                          <div className="p-5">
+                            <h3 className="text-base font-semibold text-foreground">{space.title}</h3>
+                            {space.description && (
+                              <p className="mt-2 text-sm leading-relaxed text-muted">{space.description}</p>
+                            )}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </SectionCard>
+              </ScrollReveal>
+            )}
+
             <ScrollReveal>
               <SectionCard id="gallery">
-                <CardHeaderStrip eyebrow="Gallery" subtitle="Spaces and moments from the department" />
+                <CardHeaderStrip
+                  eyebrow={galleryEyebrow ?? "Gallery"}
+                  subtitle="Classrooms, lecture halls and campus learning spaces"
+                />
                 <div className="px-6 py-8 lg:px-8 lg:py-10">
-                  <h2 className="text-3xl leading-tight text-foreground">Department Gallery</h2>
+                  <h2 className="text-3xl leading-tight text-foreground">
+                    {galleryTitle ?? "Department Gallery"}
+                  </h2>
                   <div className="mt-8 grid gap-4 sm:grid-cols-2">
                     {gallery.map((item) => (
                       <figure
@@ -459,6 +595,116 @@ export function DepartmentMainSection({ department }: { department: DepartmentPa
                 </div>
               </SectionCard>
             </ScrollReveal>
+
+            <ScrollReveal>
+              <SectionCard id="activities">
+                <CardHeaderStrip
+                  eyebrow={activitiesEyebrow ?? "Activities"}
+                  subtitle="Department events that enrich student learning"
+                />
+                <div className="px-6 py-8 lg:px-8 lg:py-10">
+                  <h2 className="text-3xl leading-tight text-foreground">
+                    {activitiesTitle ?? "Department Activities"}
+                  </h2>
+                  <div className="mt-8 grid gap-4 sm:grid-cols-2">
+                    {activities.map((activity) => (
+                      <div key={activity.title} className="rounded-xl border border-border p-5">
+                        <h3 className="text-base font-semibold text-primary">{activity.title}</h3>
+                        <p className="mt-2 text-sm leading-relaxed text-muted">{activity.description}</p>
+                        <AccentBar className="mt-4" />
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </SectionCard>
+            </ScrollReveal>
+
+            {(facultyNote || faculties.length > 0) && (
+              <ScrollReveal>
+                <SectionCard id="faculties">
+                  <CardHeaderStrip eyebrow="Faculty & Guidance" subtitle="Faculty and academic mentoring" />
+                  <div className="px-6 py-8 lg:px-8 lg:py-10">
+                    <h2 className="text-3xl leading-tight text-foreground">Faculty and Academic Mentoring</h2>
+                    {facultyNote && (
+                      <p className="mt-4 text-[15px] leading-relaxed text-muted">{facultyNote}</p>
+                    )}
+                    {faculties.length > 0 && (
+                      <StaggerContainer className="mt-8 grid gap-4 sm:grid-cols-2" stagger={0.04}>
+                        {faculties.map((faculty) => (
+                          <StaggerItem key={faculty.name}>
+                            <div className="group h-full rounded-xl border border-border bg-surface/40 p-5 transition-colors hover:border-primary/20 hover:bg-white">
+                              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-sm font-bold text-primary">
+                                {faculty.name
+                                  .split(" ")
+                                  .slice(-2)
+                                  .map((part) => part[0])
+                                  .join("")}
+                              </div>
+                              <h3 className="mt-4 text-base font-semibold text-foreground">{faculty.name}</h3>
+                              <p className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-accent">
+                                {faculty.role}
+                              </p>
+                              <p className="mt-3 text-sm leading-relaxed text-muted">{faculty.focus}</p>
+                            </div>
+                          </StaggerItem>
+                        ))}
+                      </StaggerContainer>
+                    )}
+                    <AccentBar className="mt-6" />
+                  </div>
+                </SectionCard>
+              </ScrollReveal>
+            )}
+
+            {achievements && achievements.length > 0 && (
+              <ScrollReveal>
+                <SectionCard id="achievements">
+                  <CardHeaderStrip
+                    eyebrow="Academic Achievements"
+                    subtitle="Highlights of academic performance and recognition"
+                  />
+                  <div className="px-6 py-8 lg:px-8 lg:py-10">
+                    <h2 className="text-3xl leading-tight text-foreground">Achievements</h2>
+                    <ul className="mt-8 space-y-4">
+                      {achievements.map((item, index) => (
+                        <li
+                          key={item.title}
+                          className="flex gap-4 rounded-xl border border-border bg-surface/40 px-5 py-4"
+                        >
+                          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">
+                            {String(index + 1).padStart(2, "0")}
+                          </span>
+                          <div>
+                            <h3 className="font-semibold text-foreground">{item.title}</h3>
+                            <p className="mt-1 text-sm leading-relaxed text-muted">{item.detail}</p>
+                          </div>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </SectionCard>
+              </ScrollReveal>
+            )}
+
+            {eLearning && (
+              <ScrollReveal>
+                <SectionCard id="e-learning">
+                  <CardHeaderStrip eyebrow="E-Learning" subtitle={eLearning.description} />
+                  <div className="px-6 py-8 lg:px-8 lg:py-10">
+                    <h2 className="text-3xl leading-tight text-foreground">{eLearning.title}</h2>
+                    <div className="mt-8 grid gap-4 sm:grid-cols-2">
+                      {eLearning.resources.map((resource) => (
+                        <div key={resource.label} className="rounded-xl border border-border p-5">
+                          <IconBadge icon="library" size="sm" />
+                          <h3 className="mt-4 text-base font-semibold text-foreground">{resource.label}</h3>
+                          <p className="mt-2 text-sm leading-relaxed text-muted">{resource.detail}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </SectionCard>
+              </ScrollReveal>
+            )}
           </div>
         </div>
       </div>
