@@ -30,13 +30,16 @@ export function AdmissionEnquiryModal({ open, onClose }: AdmissionEnquiryModalPr
       if (e.key === "Escape") onClose();
     };
     document.addEventListener("keydown", onKey);
-    const prev = document.body.style.overflow;
+    const prevOverflow = document.body.style.overflow;
+    const prevTouchAction = document.body.style.touchAction;
     document.body.style.overflow = "hidden";
+    document.body.style.touchAction = "none";
 
     return () => {
       window.clearTimeout(t);
       document.removeEventListener("keydown", onKey);
-      document.body.style.overflow = prev;
+      document.body.style.overflow = prevOverflow;
+      document.body.style.touchAction = prevTouchAction;
     };
   }, [open, onClose]);
 
@@ -85,17 +88,18 @@ export function AdmissionEnquiryModal({ open, onClose }: AdmissionEnquiryModalPr
 
   return (
     <div
-      className="fixed inset-0 z-[120] flex items-center justify-center bg-primary-dark/70 p-4 backdrop-blur-[2px]"
+      className="fixed inset-0 z-[120] touch-pan-y overflow-y-auto overscroll-contain bg-primary-dark/70 backdrop-blur-[2px]"
       role="presentation"
       onClick={onClose}
     >
-      <div
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby={titleId}
-        className="relative grid max-h-[92dvh] w-full max-w-4xl overflow-hidden rounded-2xl border border-border bg-white shadow-2xl lg:grid-cols-2"
-        onClick={(e) => e.stopPropagation()}
-      >
+      <div className="flex min-h-[100dvh] items-end justify-center p-3 sm:items-center sm:p-4">
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby={titleId}
+          className="relative flex h-[min(92dvh,calc(100dvh-1.5rem))] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-border bg-white shadow-2xl lg:grid lg:grid-cols-2 lg:grid-rows-1"
+          onClick={(e) => e.stopPropagation()}
+        >
         <button
           type="button"
           onClick={onClose}
@@ -108,7 +112,7 @@ export function AdmissionEnquiryModal({ open, onClose }: AdmissionEnquiryModalPr
         </button>
 
         {/* Promo panel */}
-        <aside className="relative hidden overflow-hidden bg-primary px-7 py-8 text-white lg:flex lg:flex-col">
+        <aside className="relative hidden min-h-0 overflow-hidden bg-primary px-7 py-8 text-white lg:flex lg:flex-col">
           <div
             className="pointer-events-none absolute inset-0 opacity-40"
             style={{
@@ -145,7 +149,7 @@ export function AdmissionEnquiryModal({ open, onClose }: AdmissionEnquiryModalPr
         </aside>
 
         {/* Form panel */}
-        <div className="overflow-y-auto px-5 py-7 sm:px-8 sm:py-8">
+        <div className="min-h-0 flex-1 touch-pan-y overflow-y-auto overscroll-contain [-webkit-overflow-scrolling:touch] px-5 py-7 sm:px-8 sm:py-8">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
             Admissions Open
           </p>
@@ -301,6 +305,7 @@ export function AdmissionEnquiryModal({ open, onClose }: AdmissionEnquiryModalPr
               </button>
             </form>
           )}
+        </div>
         </div>
       </div>
     </div>

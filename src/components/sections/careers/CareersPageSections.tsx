@@ -168,27 +168,41 @@ function RoleBlock({
   roles,
   departments,
   qualifications,
+  rolesInColumns = false,
 }: {
   eyebrow: string;
   title: string;
   roles: string[];
   departments: string[];
-  qualifications: string;
+  qualifications: string[];
+  rolesInColumns?: boolean;
 }) {
   return (
     <SectionCard className="group motion-lift h-full">
       <CardHeaderStrip eyebrow={eyebrow} align="left" />
       <div className="px-6 py-8 lg:px-8 lg:py-10">
         <h3 className="text-2xl leading-tight text-foreground lg:text-3xl">{title}</h3>
-        <StaggerContainer className="mt-4 flex flex-wrap gap-2" stagger={0.04}>
-          {roles.map((role) => (
-            <StaggerItem key={role}>
-              <span className="inline-block rounded-lg bg-primary px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.06em] text-white">
-                {role}
-              </span>
-            </StaggerItem>
-          ))}
-        </StaggerContainer>
+        {rolesInColumns ? (
+          <StaggerContainer className="mt-6 grid gap-3 sm:grid-cols-3" stagger={0.05}>
+            {roles.map((role) => (
+              <StaggerItem key={role}>
+                <div className="flex h-full items-center justify-center rounded-xl border border-border bg-primary px-4 py-6 text-center">
+                  <span className="text-sm font-semibold uppercase tracking-[0.08em] text-white">{role}</span>
+                </div>
+              </StaggerItem>
+            ))}
+          </StaggerContainer>
+        ) : (
+          <StaggerContainer className="mt-4 flex flex-wrap gap-2" stagger={0.04}>
+            {roles.map((role) => (
+              <StaggerItem key={role}>
+                <span className="inline-block rounded-lg bg-primary px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.06em] text-white">
+                  {role}
+                </span>
+              </StaggerItem>
+            ))}
+          </StaggerContainer>
+        )}
         <p className="mt-6 text-xs font-semibold uppercase tracking-[0.14em] text-accent">Departments</p>
         <StaggerContainer className="mt-3 flex flex-wrap gap-2" stagger={0.04}>
           {departments.map((dept) => (
@@ -198,7 +212,14 @@ function RoleBlock({
           ))}
         </StaggerContainer>
         <p className="mt-6 text-xs font-semibold uppercase tracking-[0.14em] text-accent">Qualifications</p>
-        <p className="mt-2 text-[15px] leading-relaxed text-muted">{qualifications}</p>
+        <ul className="mt-3 space-y-2">
+          {qualifications.map((item) => (
+            <li key={item} className="flex items-start gap-3 text-[15px] leading-relaxed text-muted">
+              <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
+              {item}
+            </li>
+          ))}
+        </ul>
         <AccentBar className="mt-6" />
       </div>
     </SectionCard>
@@ -260,6 +281,7 @@ export function CareersMainSection() {
                     roles={engineeringRoles.roles}
                     departments={engineeringRoles.departments}
                     qualifications={engineeringRoles.qualifications}
+                    rolesInColumns
                   />
                 </StaggerItem>
                 <StaggerItem>

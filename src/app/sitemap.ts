@@ -6,6 +6,8 @@ const routes: { path: string; changeFrequency: MetadataRoute.Sitemap[number]["ch
   { path: "/", changeFrequency: "weekly", priority: 1 },
   { path: "/about", changeFrequency: "monthly", priority: 0.9 },
   { path: "/about/leadership", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/about/approvals/aicte", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/about/approvals/biher", changeFrequency: "monthly", priority: 0.8 },
   { path: "/academics", changeFrequency: "weekly", priority: 0.9 },
   { path: "/departments", changeFrequency: "weekly", priority: 0.9 },
   { path: "/campus-life", changeFrequency: "weekly", priority: 0.8 },

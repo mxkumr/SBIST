@@ -97,13 +97,13 @@ export const mainNavigation: NavItem[] = [
         children: [
           {
             label: "AICTE",
-            href: "/about#approval-aicte",
+            href: "/about/approvals/aicte",
             description: "Approved by AICTE, New Delhi",
             icon: "requirements",
           },
           {
             label: "BIHER",
-            href: "/about#approval-biher",
+            href: "/about/approvals/biher",
             description: "Constituent institution of BIHER",
             icon: "programs",
           },
@@ -378,7 +378,7 @@ export const siteConfig = {
   shortName: "SBIST",
   url: "https://www.sbist.in",
   logo: "/images/logo-original.png",
-  biherLogo: "/images/biher-logo.png",
+  biherLogo: "/images/biher-logo.svg",
   biherName: "Bharath Institute of Higher Education and Research",
   email: "officesbist@gmail.com",
   phone: "+91 9150135754",

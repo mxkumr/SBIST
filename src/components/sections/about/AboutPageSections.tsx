@@ -413,6 +413,17 @@ function ApprovalsSection() {
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">{item.subtitle}</p>
               <h3 className="mt-3 text-2xl leading-tight text-foreground">{item.title}</h3>
               <p className="mt-4 text-[15px] leading-relaxed text-muted">{item.body}</p>
+              {"href" in item && item.href && (
+                <Link
+                  href={item.href}
+                  className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-accent"
+                >
+                  {"ctaLabel" in item && item.ctaLabel ? item.ctaLabel : "Learn more"}
+                  <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  </svg>
+                </Link>
+              )}
               <AccentBar className="group mt-6" />
             </div>
           </SectionCard>

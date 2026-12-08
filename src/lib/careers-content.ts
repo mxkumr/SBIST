@@ -1,9 +1,10 @@
 import type { NavIconName } from "@/lib/navigation";
-import { contactContent, stockImages } from "@/lib/home-content";
+import { stockImages } from "@/lib/home-content";
 import { siteConfig } from "@/lib/navigation";
 
-const applicationEmail = contactContent.email;
+const applicationEmail = "hr@sbist.edu.in";
 const applicationMailto = `mailto:${applicationEmail}?subject=Faculty%20Application`;
+const hrPhones = ["+91 93613 37218", "+91 93613 37267"] as const;
 
 export const careersPageContent = {
   header: {
@@ -16,39 +17,47 @@ export const careersPageContent = {
     backgroundImage: stockImages.campus,
   },
   affiliations: {
-    address: "No. 7, Works Road, Chromepet, Chennai - 600 044",
+    address: "No. 7, Works Road, Chrompet, Chennai - 600 044",
     approvals: [
       "Approved by AICTE, New Delhi",
-      "A Constituent Institution of Bharath Institute of Higher Education and Research (Declared as Deemed to be University u/s 3 of UGC Act, 1956) Chennai",
+      "Affiliated to Deemed University BIHER (Bharath Institute of Higher Education and Research)",
     ],
   },
   announcement: {
     eyebrow: "Now Hiring",
     title: "Applications Invited for Faculty Recruitment",
-    description: `SBIST welcomes qualified academicians to join our Chromepet campus. Applicants may email their résumé directly to ${applicationEmail} to apply for faculty positions.`,
+    description: `SBIST welcomes qualified academicians to join our Chrompet campus. Applicants may email their résumé directly to ${applicationEmail} to apply for faculty positions.`,
   },
   engineeringRoles: {
     eyebrow: "Engineering & Management",
-    title: "Professors · Associate Professors · Assistant Professors",
+    title: "Open Faculty Positions",
     departments: ["BME", "ICT", "CSE", "ECE", "MECH", "CIVIL", "BBA", "BCA"],
-    qualifications: "Ph.D / M.E / M.Tech / MBA / MCA - First Class with Teaching Experience",
+    qualifications: [
+      "Ph.D / M.E / M.Tech / MBA / MCA",
+      "First Class with Teaching Experience",
+      "Ph.D with relevant experience is a must for Professor / Associate Professor post",
+    ],
     roles: ["Professor", "Associate Professor", "Assistant Professor"],
   },
   scienceRoles: {
-    eyebrow: "Basic Sciences & Humanities",
+    eyebrow: "Science & Humanities",
     title: "Assistant Professors",
     departments: ["Physics", "Chemistry", "Maths", "English"],
-    qualifications: "M.Sc, Ph.D",
+    qualifications: [
+      "M.Sc with NET/SLET or Ph.D",
+      "First Class with Teaching Experience",
+      "Ph.D with relevant experience is a must for Professor / Associate Professor post",
+    ],
     roles: ["Assistant Professor"],
   },
   criteria: {
     payScale: "As per AICTE Norms",
     preferences: [
-      "Preference will be given for candidates with First Class in both UG & PG with teaching experience in engineering colleges.",
-      "Ph.D with relevant experience is a must for Professor and Associate Professor posts.",
+      "Preference will be given to candidates with First Class in both UG & PG with Teaching Experience in Engineering Colleges.",
+      "Ph.D with relevant experience is a must for Professor / Associate Professor post.",
     ],
-    deadline: "31.08.2026",
-    deadlineNote: `Eligible candidates may apply by emailing their résumé to ${applicationEmail} before the deadline. Shortlisted applicants will be contacted by the office.`,
+    deadline: "Open",
+    deadlineNote: `Eligible candidates may apply at www.sbist.edu.in or send a résumé to ${applicationEmail}.`,
   },
   apply: {
     eyebrow: "How to Apply",
@@ -56,11 +65,11 @@ export const careersPageContent = {
     description: `Email your résumé and supporting documents to ${applicationEmail}. Include your department preference, qualifications and teaching experience in the message.`,
     applicationMailto,
     applicationCta: "Email Your Application",
-    website: "www.sbist.in",
-    websiteHref: "https://www.sbist.in",
+    website: "www.sbist.edu.in",
+    websiteHref: "https://www.sbist.edu.in",
     email: applicationEmail,
-    phones: [...contactContent.phones],
-    phone: contactContent.phones.join(", "),
+    phones: [...hrPhones],
+    phone: hrPhones.join(" / "),
     signatory: "Registrar",
     instituteName: siteConfig.name,
   },
