@@ -33,6 +33,15 @@
   --font-heading: var(--font-cinzel);
   --font-watermark: var(--font-cinzel);
   --font-watermark-alt: var(--font-cinzel);
+  /* Default Tailwind text-sm is 14px; raise to 16px for readability */
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.5rem;
+}
+
+/* Keep navbar compact at original text-sm (14px) */
+.site-navbar {
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
 }
 
 /* Accessible visually-hidden text (homepage H1 fallback, etc.) */

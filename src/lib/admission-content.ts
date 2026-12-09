@@ -10,9 +10,9 @@ export const admissionEnquiryContent = {
     headline: "Apply Now for 2026-27",
     points: [
       "AICTE-approved programmes",
-      "BIHER-affiliated B.Tech courses",
+      "Constituent Institution of BIHER (Bharath University), Chennai-73.",
       "Modern labs & campus facilities",
-      "Chromepet, Chennai campus",
+      "Chromepet, Chennai -44.",
     ],
   },
   submitLabel: "Submit Admission Enquiry",

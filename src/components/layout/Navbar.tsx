@@ -409,7 +409,7 @@ export function Navbar({ variant = "default" }: NavbarProps) {
   const activeNavItem = mainNavigation.find((item) => item.label === activeMenu);
 
   return (
-    <header className={headerClass} onMouseLeave={closeMegaMenu}>
+    <header className={`site-navbar ${headerClass}`} onMouseLeave={closeMegaMenu}>
       {!isHero && (
         <div className="hidden border-b border-border bg-primary lg:block">
           <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 text-xs text-white/90 lg:px-8">
