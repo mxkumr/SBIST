@@ -376,10 +376,10 @@ function StackProgress({
   return (
     <div
       ref={ref}
-      className="pointer-events-none absolute inset-y-0 right-0 hidden w-0 lg:block"
+      className="pointer-events-none absolute inset-y-0 right-3 hidden w-6 lg:block xl:right-4"
       aria-hidden
     >
-      <div className="sticky top-1/2 z-30 flex -translate-y-1/2 flex-col items-center gap-3 pr-4 xl:pr-6">
+      <div className="sticky top-1/2 z-30 flex -translate-y-1/2 flex-col items-center gap-3">
         <div className="relative h-36 w-px overflow-hidden bg-border">
           <motion.div
             className="absolute inset-x-0 top-0 w-full origin-top bg-accent"

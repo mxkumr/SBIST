@@ -185,10 +185,10 @@ export function AicteApprovalMainSection() {
 
   return (
     <section className="bg-background py-16 lg:py-24">
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 lg:grid-cols-[280px_minmax(0,1fr)] lg:px-8">
+      <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)] gap-8 px-4 lg:grid-cols-[280px_minmax(0,1fr)] lg:px-8">
         <ApprovalSidebar />
 
-        <div className="space-y-8">
+        <div className="min-w-0 space-y-8">
           <ScrollReveal>
             <SectionCard id="overview">
               <CardHeaderStrip eyebrow={overview.eyebrow} subtitle="All India Council for Technical Education" />
