@@ -146,16 +146,16 @@ export const mainNavigation: NavItem[] = [
         icon: "requirements",
       },
       {
+        label: "Syllabus",
+        href: "/academics/syllabus",
+        description: "BBA, BCA, Biomedical and Computer Science",
+        icon: "library",
+      },
+      {
         label: "Why Join SBIST",
         href: "/academics#why-join",
         description: "Faculty, labs and community",
         icon: "faculty",
-      },
-      {
-        label: "Professional Opinions",
-        href: "/academics#alumni",
-        description: "What professionals say",
-        icon: "alumni",
       },
       {
         label: "Admissions",

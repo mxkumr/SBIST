@@ -9,6 +9,7 @@ export const BUILT_ROUTES = new Set([
   "/academics/academic-calendar",
   "/academics/academic-schedule",
   "/academics/regulations",
+  "/academics/syllabus",
   "/departments",
   "/contact",
   "/careers",

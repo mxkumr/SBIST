@@ -12,6 +12,7 @@ const routes: { path: string; changeFrequency: MetadataRoute.Sitemap[number]["ch
   { path: "/academics/academic-calendar", changeFrequency: "monthly", priority: 0.75 },
   { path: "/academics/academic-schedule", changeFrequency: "monthly", priority: 0.75 },
   { path: "/academics/regulations", changeFrequency: "monthly", priority: 0.75 },
+  { path: "/academics/syllabus", changeFrequency: "monthly", priority: 0.75 },
   { path: "/departments", changeFrequency: "weekly", priority: 0.9 },
   { path: "/campus-life", changeFrequency: "weekly", priority: 0.8 },
   { path: "/sbiol", changeFrequency: "weekly", priority: 0.8 },
