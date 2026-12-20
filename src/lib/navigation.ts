@@ -140,6 +140,12 @@ export const mainNavigation: NavItem[] = [
         icon: "library",
       },
       {
+        label: "Regulations",
+        href: "/academics/regulations",
+        description: "B.Tech, BBA and BCA regulations",
+        icon: "requirements",
+      },
+      {
         label: "Why Join SBIST",
         href: "/academics#why-join",
         description: "Faculty, labs and community",
