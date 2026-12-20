@@ -12,7 +12,7 @@ export const admissionEnquiryContent = {
       "AICTE-approved programmes",
       "Constituent Institution of BIHER (Bharath University), Chennai-73.",
       "Modern labs & campus facilities",
-      "Chromepet, Chennai -44.",
+      "Chromepet, Chennai-44.",
     ],
   },
   submitLabel: "Submit Admission Enquiry",

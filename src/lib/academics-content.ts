@@ -48,7 +48,7 @@ export const academicsPageContent = {
       },
       { label: "Why Join SBIST", href: "/academics#why-join", icon: "faculty" as NavIconName },
       { label: "Alumni Network", href: "/academics#alumni", icon: "alumni" as NavIconName },
-      { label: "Admissions", href: "/academics#admissions", icon: "apply" as NavIconName },
+      { label: "Admissions", href: "/admissions", icon: "apply" as NavIconName },
     ],
     image: academicsImages.sidebar,
   },

@@ -85,7 +85,7 @@ function DesktopNavItem({ item, activeMenu, onToggle, onClose, useLightNav }: Na
     return (
       <Link
         href={item.href}
-        className={`inline-block rounded-lg px-3 py-2 text-sm font-medium ${hoverClass} ${linkClass}`}
+        className={`inline-block whitespace-nowrap rounded-lg px-1 py-2 text-sm font-medium ${hoverClass} ${linkClass}`}
       >
         {item.label}
       </Link>
@@ -102,7 +102,7 @@ function DesktopNavItem({ item, activeMenu, onToggle, onClose, useLightNav }: Na
           onClick={() => onToggle(item.label)}
           onMouseEnter={() => onToggle(item.label)}
           className={[
-            "inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium",
+            "inline-flex items-center gap-1 whitespace-nowrap rounded-lg px-1 py-2 text-sm font-medium",
             hoverClass,
             linkClass,
             isOpen
@@ -176,7 +176,7 @@ function DesktopNavItem({ item, activeMenu, onToggle, onClose, useLightNav }: Na
       onClick={() => onToggle(item.label)}
       onMouseEnter={() => onToggle(item.label)}
       className={[
-        "inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium",
+        "inline-flex items-center gap-1 whitespace-nowrap rounded-lg px-1 py-2 text-sm font-medium",
         hoverClass,
         linkClass,
         isOpen
@@ -444,14 +444,14 @@ export function Navbar({ variant = "default" }: NavbarProps) {
           <Image
             src={siteConfig.logo}
             alt={siteConfig.name}
-            width={360}
-            height={96}
-            className="h-12 w-auto max-w-[180px] object-contain object-left sm:h-14 sm:max-w-[240px] lg:h-16 lg:max-w-[300px]"
+            width={160}
+            height={160}
+            className="h-16 w-auto object-contain object-left xl:h-[4.5rem]"
             priority
           />
         </Link>
 
-        <div className="hidden items-center lg:flex lg:gap-0.5">
+        <div className="hidden items-center xl:flex xl:gap-0.5">
           {mainNavigation.map((item) => (
             <DesktopNavItem
               key={item.label}
@@ -467,20 +467,20 @@ export function Navbar({ variant = "default" }: NavbarProps) {
         <div className="flex items-center gap-2 sm:gap-3 lg:gap-4">
           <button
             type="button"
-            className={`hidden p-1.5 motion-premium lg:block ${iconClass}`}
+            className={`hidden p-1.5 motion-premium xl:block ${iconClass}`}
             aria-label="Search"
           >
             <SearchIcon />
           </button>
 
           <span
-            className={`hidden h-5 w-px lg:block ${useLightNav ? "bg-white/30" : "bg-border"}`}
+            className={`hidden h-5 w-px xl:block ${useLightNav ? "bg-white/30" : "bg-border"}`}
           />
 
           <button
             type="button"
             className={[
-              "inline-flex items-center justify-center rounded-xl p-2.5 motion-premium lg:hidden",
+              "inline-flex items-center justify-center rounded-xl p-2.5 motion-premium xl:hidden",
               useLightNav
                 ? "bg-white/15 text-white ring-1 ring-white/25 backdrop-blur-sm hover:bg-white/25"
                 : mobileOpen
@@ -497,7 +497,7 @@ export function Navbar({ variant = "default" }: NavbarProps) {
           <button
             type="button"
             onClick={openApply}
-            className="hidden items-center gap-2 rounded-full bg-[#f5c518] px-4 py-2 text-xs font-bold text-[#1a1a1a] motion-premium hover:bg-[#e8b80f] sm:inline-flex sm:gap-3 sm:px-5 sm:py-2.5 sm:text-sm"
+            className="hidden items-center gap-2 whitespace-nowrap rounded-full bg-[#f5c518] px-4 py-2 text-xs font-bold text-[#1a1a1a] motion-premium hover:bg-[#e8b80f] sm:inline-flex sm:gap-2 sm:px-4 sm:py-2.5 sm:text-sm"
           >
             Apply Now
             <ApplyArrowIcon />
@@ -506,9 +506,9 @@ export function Navbar({ variant = "default" }: NavbarProps) {
           <Image
             src={siteConfig.biherLogo}
             alt={siteConfig.biherName}
-            width={96}
-            height={96}
-            className="h-11 w-11 shrink-0 object-contain sm:h-12 sm:w-12 lg:h-14 lg:w-14"
+            width={285}
+            height={120}
+            className="h-10 w-auto shrink-0 object-contain sm:h-11 xl:h-12"
             priority
           />
         </div>
@@ -523,7 +523,7 @@ export function Navbar({ variant = "default" }: NavbarProps) {
       )}
 
       {mobileOpen && (
-        <div className="border-t border-accent/30 bg-white lg:hidden">
+        <div className="border-t border-accent/30 bg-white xl:hidden">
           <div className="h-0.5 w-full bg-linear-to-r from-primary via-accent to-primary" />
           <div className="max-h-[min(78vh,640px)] overflow-y-auto overscroll-contain px-3 pb-5 pt-3 sm:px-4">
             <p className="mb-2 px-4 text-[10px] font-bold uppercase tracking-[0.18em] text-accent">

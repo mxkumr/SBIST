@@ -112,6 +112,60 @@ export const mainNavigation: NavItem[] = [
     ],
   },
   {
+    label: "Admissions",
+    href: "/admissions",
+    dropdown: [
+      {
+        label: "Admissions Overview",
+        href: "/admissions",
+        description: "Pathways, learning and approvals",
+        icon: "about",
+      },
+      {
+        label: "Admissions 2027-28",
+        href: "/admissions/2027-28",
+        description: "Annual updates and catalogue",
+        icon: "events",
+      },
+      {
+        label: "Programmes and Eligibility",
+        href: "/admissions/programmes",
+        description: "Programme cards and eligibility",
+        icon: "programs",
+      },
+      {
+        label: "How to Apply",
+        href: "/admissions/how-to-apply",
+        description: "Steps and document checklist",
+        icon: "apply",
+      },
+      {
+        label: "Fees and Financial Assistance",
+        href: "/admissions/fees-financial-assistance",
+        description: "Fees, scholarships and loans",
+        icon: "tuition",
+      },
+      {
+        label: "Brochure and Downloads",
+        href: "/admissions/downloads",
+        description: "Current resources and updates",
+        icon: "library",
+      },
+      {
+        label: "Frequently Asked Questions",
+        href: "/admissions/faqs",
+        description: "Common admission questions",
+        icon: "faq",
+      },
+      {
+        label: "Admission Enquiry",
+        href: "/admissions/enquiry",
+        description: "Contact the admissions team",
+        icon: "requirements",
+      },
+    ],
+  },
+  {
     label: "Academics",
     href: "/academics",
     dropdown: [
@@ -159,7 +213,7 @@ export const mainNavigation: NavItem[] = [
       },
       {
         label: "Admissions",
-        href: "/academics#admissions",
+        href: "/admissions",
         description: "Start your academic journey",
         icon: "apply",
       },

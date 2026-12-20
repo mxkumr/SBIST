@@ -125,9 +125,9 @@ export function AdmissionEnquiryModal({ open, onClose }: AdmissionEnquiryModalPr
             <Image
               src={siteConfig.logo}
               alt={siteConfig.shortName}
-              width={160}
-              height={48}
-              className="rounded-md bg-[#f5f3ec] px-2 py-1 object-contain"
+              width={224}
+              height={224}
+              className="h-28 w-28 rounded-md bg-[#f5f3ec] p-1.5 object-contain"
             />
             <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
               {promo.eyebrow}

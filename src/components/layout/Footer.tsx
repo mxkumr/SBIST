@@ -11,6 +11,7 @@ const campusLinks = [
 ];
 
 const usefulLinks = [
+  { label: "Admissions", href: "/admissions" },
   { label: "SBIOL Online", href: "/sbiol" },
   { label: "SBSB", href: "/sbsb" },
   { label: "Careers", href: "/careers" },
@@ -35,9 +36,9 @@ export function Footer() {
               <Image
                 src={siteConfig.logo}
                 alt={siteConfig.name}
-                width={320}
-                height={88}
-                className="h-11 w-auto max-w-[220px] object-contain object-left sm:h-12 sm:max-w-[260px]"
+                width={160}
+                height={160}
+                className="h-16 w-auto object-contain object-left sm:h-20"
               />
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-white/70">
@@ -155,9 +156,9 @@ export function Footer() {
             <Image
               src={siteConfig.biherLogo}
               alt={siteConfig.biherName}
-              width={88}
-              height={88}
-              className="h-12 w-12 object-contain sm:h-14 sm:w-14"
+              width={285}
+              height={120}
+              className="h-12 w-auto object-contain sm:h-14"
             />
           </div>
         </div>
