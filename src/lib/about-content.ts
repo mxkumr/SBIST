@@ -52,8 +52,7 @@ export const aboutPageContent = {
     title: "Message from the Dean",
     role: "Dean, Sree Balaji Institute of Science and Technology",
     paragraphs: [
-      "Welcome to Sree Balaji Institute of Science and Technology. Our academic community is committed to rigorous teaching, modern laboratories and mentoring that helps every student grow in skill and character.",
-      "We prepare engineers and professionals who can think clearly, work with integrity and contribute meaningfully to industry and society. I invite you to explore our programmes and join a campus where learning is purposeful and futures are built with care.",
+      "It is my pleasure to welcome you to Sree Balaji Institute of Science and Technology (SBIST). We are committed to providing quality education through continuous improvement in teaching, learning, research, and innovation. Our well-trained and experienced faculty members, supported by well-equipped laboratories, promote academic excellence and practical learning. Through learner-centric approaches and Outcome-Based Education (OBE), we encourage creativity, innovation, and skill development. We strive to uphold transparency, accountability, and integrity while preparing students to meet professional challenges and contribute meaningfully to society. I wish all our students success in their academic and professional journeys.",
     ],
   },
   approvals: {
@@ -105,7 +104,7 @@ export const aboutPageContent = {
   vision: {
     title: "Our Vision",
     description:
-      "In a world rapidly reshaped by AI and technology, Balaji stands as a beacon of what makes us truly human. Our vision is to nurture not just sharp minds, but resilient souls empowering every individual to discover their purpose, lead with empathy, and thrive in an ever-changing world. We strive to inspire creative thinkers, ethical leaders, and lifelong learners who will shape a future defined by intelligence, grounded in humanity.",
+      "To institutionalize a culture of quality that promotes continuous improvement in teaching-learning, research, innovation, governance, and student support systems, thereby achieving academic excellence and institutional distinction.",
     image: "/images/Dr-Nisha.jpg",
     imageAlt: "DR. J. Srinisha Elamaran, Founder & Chairman of SBIST",
     founderName: "DR. J. Srinisha Elamaran",
@@ -133,8 +132,13 @@ export const aboutPageContent = {
   },
   mission: {
     title: "Our Mission",
-    description:
-      "Our mission is to deliver quality education that blends strong academic foundations with practical, industry-aligned learning. We are committed to mentoring every student with care, fostering innovation and research, and building graduates who lead with skill, integrity and social responsibility.",
+    items: [
+      "To develop a structured system for conscious, consistent, and catalytic improvement in academic and administrative performance.",
+      "To internalize quality culture aligned with AICTE and NAAC standards.",
+      "To promote Outcome-Based Education (OBE) and learner-centric methodologies.",
+      "To enhance research productivity and innovation ecosystem.",
+      "To ensure transparency, accountability, and participatory governance.",
+    ],
     pillars: [
       {
         title: "Quality Education",

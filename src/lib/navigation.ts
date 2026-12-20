@@ -134,6 +134,12 @@ export const mainNavigation: NavItem[] = [
         icon: "events",
       },
       {
+        label: "Academic Schedule",
+        href: "/academics/academic-schedule",
+        description: "B.Tech first and second year dates",
+        icon: "library",
+      },
+      {
         label: "Why Join SBIST",
         href: "/academics#why-join",
         description: "Faculty, labs and community",

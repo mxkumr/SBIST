@@ -74,8 +74,8 @@ export function AcademicCalendarMainSection() {
                   <Image
                     src={page.src}
                     alt={page.alt}
-                    width={1190}
-                    height={1684}
+                    width={"width" in page ? Number(page.width) : 1190}
+                    height={"height" in page ? Number(page.height) : 1684}
                     quality={90}
                     className="h-auto w-full"
                     sizes="(max-width: 1024px) 100vw, 896px"

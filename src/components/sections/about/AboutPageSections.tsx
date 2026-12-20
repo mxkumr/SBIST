@@ -257,23 +257,6 @@ function AboutSidebar() {
   );
 }
 
-function BalajiHighlightDescription({ text }: { text: string }) {
-  const parts = text.split("Balaji");
-
-  return (
-    <p className="mt-5 text-base leading-relaxed text-muted">
-      {parts.map((part, index) => (
-        <span key={index}>
-          {part}
-          {index < parts.length - 1 && (
-            <span className="font-heading font-semibold tracking-wide text-primary">Balaji</span>
-          )}
-        </span>
-      ))}
-    </p>
-  );
-}
-
 function PillarsGrid({ pillars }: { pillars: typeof aboutPageContent.vision.pillars }) {
   return (
     <StaggerContainer className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" stagger={0.06}>
@@ -306,7 +289,7 @@ function VisionMissionCard() {
               <IconBadge icon="mission" size="md" />
               <h2 className="text-3xl leading-tight text-foreground lg:text-[2.25rem]">{vision.title}</h2>
             </div>
-            <BalajiHighlightDescription text={vision.description} />
+            <p className="mt-5 text-base leading-relaxed text-muted">{vision.description}</p>
             <AccentBar className="mt-6" />
           </div>
           <div className="group border-t border-border px-6 py-8 lg:border-l lg:border-t-0 lg:px-8 lg:py-10">
@@ -314,7 +297,14 @@ function VisionMissionCard() {
               <IconBadge icon="programs" size="md" />
               <h2 className="text-3xl leading-tight text-foreground lg:text-[2.25rem]">{mission.title}</h2>
             </div>
-            <p className="mt-5 text-base leading-relaxed text-muted">{mission.description}</p>
+            <ul className="mt-5 space-y-3">
+              {mission.items.map((item) => (
+                <li key={item} className="flex items-start gap-3 text-base leading-relaxed text-muted">
+                  <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
             <AccentBar className="mt-6" />
           </div>
         </div>

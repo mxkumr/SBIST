@@ -387,7 +387,7 @@ export function DepartmentsIndexSection() {
                       src={dept.image}
                       alt={dept.name}
                       fill
-                      quality={85}
+                      quality={90}
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                       sizes="(max-width: 768px) 100vw, 33vw"
                     />
@@ -660,7 +660,7 @@ export function DepartmentMainSection({ department }: { department: DepartmentPa
                                 src={space.image}
                                 alt={space.title}
                                 fill
-                                quality={85}
+                                quality={90}
                                 className="object-cover"
                                 sizes="(max-width: 768px) 100vw, 35vw"
                               />
@@ -704,7 +704,7 @@ export function DepartmentMainSection({ department }: { department: DepartmentPa
                           src={item.src}
                           alt={item.alt}
                           fill
-                          quality={85}
+                          quality={90}
                           className="object-cover transition-transform duration-500 group-hover:scale-105"
                           sizes="(max-width: 768px) 100vw, 35vw"
                         />

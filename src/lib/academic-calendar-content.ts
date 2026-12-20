@@ -16,7 +16,7 @@ export const academicCalendarPageContent = {
     eyebrow: "Academics",
     title: "Odd semester calendar",
     description:
-      "Official academic calendars for First Year (CS & BM) and Second Year (CS). Browse the signed calendar pages below, or download the PDF for each batch.",
+      "Official academic calendars for First Year (CS & BM), Second Year (CS), and First Year (BBA/BCA). Browse the signed calendar pages below, or download the PDF for each batch.",
     note: "Reopening for the next semester: 10 February 2027.",
   },
   calendars: [
@@ -63,6 +63,35 @@ export const academicCalendarPageContent = {
         {
           src: "/images/academic-calendars/second-year-cs-p3.jpg",
           alt: "Second Year CS academic calendar page 3 - December 2026 to February 2027",
+        },
+      ],
+    },
+    {
+      id: "first-year-bba-bca",
+      title: "First Year - BBA & BCA",
+      subtitle: "Sep 2026 to Feb 2027 (Odd Semester)",
+      description:
+        "Induction programme, commencement of first-year BBA/BCA classes, unit completion milestones, CAT1 / CAT2 / CAT3 and end-semester examinations.",
+      pdfHref: "/docs/Academic%20Calendars/Academic%20Calender%20BBA%20%26%20BCA.pdf",
+      pdfLabel: "Download BBA & BCA PDF",
+      pages: [
+        {
+          src: "/images/academic-calendars/bba-bca-p1.jpg",
+          alt: "First Year BBA and BCA academic calendar page 1 - September to October 2026",
+          width: 1400,
+          height: 2000,
+        },
+        {
+          src: "/images/academic-calendars/bba-bca-p2.jpg",
+          alt: "First Year BBA and BCA academic calendar page 2 - October to December 2026",
+          width: 1400,
+          height: 1955,
+        },
+        {
+          src: "/images/academic-calendars/bba-bca-p3.jpg",
+          alt: "First Year BBA and BCA academic calendar page 3 - December 2026 to February 2027",
+          width: 1400,
+          height: 1967,
         },
       ],
     },

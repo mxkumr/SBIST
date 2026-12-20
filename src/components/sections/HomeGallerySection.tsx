@@ -44,7 +44,7 @@ function GalleryCard({
         src={item.src}
         alt={item.alt}
         fill
-        quality={85}
+        quality={90}
         className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
         sizes="(max-width: 640px) 72vw, 260px"
       />
