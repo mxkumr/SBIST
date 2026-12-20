@@ -506,7 +506,7 @@ export function DepartmentMainSection({ department }: { department: DepartmentPa
     <section className="bg-background py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-[280px_1fr] lg:gap-14 xl:gap-16">
-          <ScrollReveal direction="left" className="hidden lg:block">
+          <ScrollReveal direction="left" className="hidden lg:block" amount={0}>
             <DepartmentSidebar department={department} />
           </ScrollReveal>
 

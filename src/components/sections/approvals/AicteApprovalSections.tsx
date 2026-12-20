@@ -6,7 +6,9 @@ import { useMemo, useState, type ReactNode } from "react";
 import { NavIcon } from "@/components/layout/NavIcons";
 import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/motion/ScrollAnimations";
 import {
+  aicteAllDocuments,
   aicteApprovalPageContent,
+  aicteDocumentGroups,
   aicteDocuments,
   type AicteDocument,
 } from "@/lib/aicte-approval-content";
@@ -93,45 +95,56 @@ function AccentBar({ className = "" }: { className?: string }) {
   );
 }
 
-function DocumentPickerCard({
-  doc,
-  active,
+function DocumentList({
+  documents,
+  activeDoc,
   onSelect,
 }: {
-  doc: AicteDocument;
-  active: boolean;
-  onSelect: () => void;
+  documents: AicteDocument[];
+  activeDoc: AicteDocument | undefined;
+  onSelect: (id: string) => void;
 }) {
   return (
-    <button
-      type="button"
-      onClick={onSelect}
-      className={`group w-full rounded-2xl border px-5 py-5 text-left transition-colors ${
-        active
-          ? "border-accent/50 bg-primary text-white shadow-sm"
-          : "border-border bg-white hover:border-primary/25 hover:bg-surface/60"
-      }`}
-    >
-      <div className="flex items-start justify-between gap-3">
-        <span
-          className={`rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.14em] ${
-            active ? "bg-accent text-primary-dark" : "bg-primary/5 text-accent"
-          }`}
-        >
-          {doc.type} · {doc.year}
-        </span>
-        {active && (
-          <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-accent">Viewing</span>
-        )}
-      </div>
-      <h3 className={`mt-3 text-lg font-semibold leading-snug ${active ? "text-white" : "text-foreground"}`}>
-        {doc.shortTitle}
-      </h3>
-      <p className={`mt-2 text-sm leading-relaxed ${active ? "text-white/75" : "text-muted"}`}>
-        {doc.description}
-      </p>
-      <AccentBar className={`mt-5 ${active ? "bg-accent" : ""}`} />
-    </button>
+    <ul className="divide-y divide-border overflow-hidden rounded-2xl border border-border bg-white">
+      {documents.map((doc) => {
+        const active = doc.id === activeDoc?.id;
+        const meta = doc.year ? doc.year : doc.number;
+        const label = doc.year ? doc.shortTitle : doc.title;
+
+        return (
+          <li key={doc.id}>
+            <button
+              type="button"
+              onClick={() => onSelect(doc.id)}
+              aria-current={active ? "true" : undefined}
+              className={`flex w-full items-center gap-3 px-4 py-3.5 text-left transition-colors sm:px-5 ${
+                active ? "bg-primary text-white" : "bg-white text-foreground hover:bg-surface"
+              }`}
+            >
+              <span className="w-16 shrink-0 text-xs font-semibold uppercase tracking-[0.08em] text-accent">
+                {meta}
+              </span>
+              <span className="min-w-0 flex-1 text-sm font-medium leading-snug">{label}</span>
+              {active && (
+                <span className="shrink-0 text-[10px] font-semibold uppercase tracking-[0.14em] text-accent">
+                  Viewing
+                </span>
+              )}
+            </button>
+            {active && activeDoc && (
+              <div className="border-t border-border bg-surface/40 p-3 sm:p-4">
+                <PdfDocumentViewer
+                  key={activeDoc.id}
+                  fileUrl={activeDoc.href}
+                  title={activeDoc.year ? `${activeDoc.title} · ${activeDoc.year}` : activeDoc.title}
+                  downloadName={activeDoc.fileName}
+                />
+              </div>
+            )}
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 
@@ -166,7 +179,7 @@ export function AicteApprovalMainSection() {
   const { overview, documents } = aicteApprovalPageContent;
   const [activeId, setActiveId] = useState(aicteDocuments[0]?.id ?? "");
   const activeDoc = useMemo(
-    () => aicteDocuments.find((doc) => doc.id === activeId) ?? aicteDocuments[0],
+    () => aicteAllDocuments.find((doc) => doc.id === activeId) ?? aicteDocuments[0],
     [activeId],
   );
 
@@ -205,33 +218,28 @@ export function AicteApprovalMainSection() {
             </SectionCard>
           </ScrollReveal>
 
-          <ScrollReveal>
+          <ScrollReveal amount={0}>
             <SectionCard id="documents">
               <CardHeaderStrip eyebrow={documents.eyebrow} subtitle={documents.description} />
               <div className="px-6 py-8 lg:px-8 lg:py-10">
                 <h2 className="text-3xl leading-tight text-foreground lg:text-[2.25rem]">{documents.title}</h2>
                 <AccentBar className="mt-6" />
 
-                <div className="mt-8 grid gap-4 md:grid-cols-3">
-                  {aicteDocuments.map((doc) => (
-                    <DocumentPickerCard
-                      key={doc.id}
-                      doc={doc}
-                      active={doc.id === activeDoc?.id}
-                      onSelect={() => setActiveId(doc.id)}
-                    />
+                <div className="mt-8 space-y-8">
+                  {aicteDocumentGroups.map((group) => (
+                    <div key={group.id} id={group.sectionId} className="scroll-mt-28">
+                      <h3 className="text-xl font-semibold text-primary">{group.title}</h3>
+                      <p className="mt-1.5 text-sm leading-relaxed text-muted">{group.description}</p>
+                      <div className="mt-4">
+                        <DocumentList
+                          documents={group.documents}
+                          activeDoc={activeDoc}
+                          onSelect={setActiveId}
+                        />
+                      </div>
+                    </div>
                   ))}
                 </div>
-
-                {activeDoc && (
-                  <div className="mt-8">
-                    <PdfDocumentViewer
-                      fileUrl={activeDoc.href}
-                      title={`${activeDoc.title} · ${activeDoc.year}`}
-                      downloadName={activeDoc.fileName}
-                    />
-                  </div>
-                )}
 
                 <div className="mt-8 rounded-2xl border border-border bg-surface/50 px-5 py-5 sm:flex sm:items-center sm:justify-between sm:gap-4">
                   <div>
