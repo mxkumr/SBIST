@@ -6,6 +6,14 @@ const nextConfig: NextConfig = {
   productionBrowserSourceMaps: false,
   serverExternalPackages: ["pdfjs-dist"],
   turbopack: {},
+  async rewrites() {
+    return [
+      {
+        source: "/docs/biher/:path*",
+        destination: "/docs/BIHER/:path*",
+      },
+    ];
+  },
   async headers() {
     return [
       {

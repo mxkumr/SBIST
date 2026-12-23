@@ -22,7 +22,7 @@ export const biherDocuments: BiherDocument[] = [
     description:
       "Official BIHER affiliation and approval documentation for Sree Balaji Institute of Science and Technology.",
     fileName: "BIHER-Approval.pdf",
-    href: "/docs/biher/biher-approval.pdf",
+    href: "/docs/BIHER/biher-approval.pdf",
   },
 ];
 

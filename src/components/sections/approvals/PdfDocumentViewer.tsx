@@ -17,6 +17,7 @@ export function PdfDocumentViewer({ fileUrl, title, downloadName }: PdfDocumentV
   const viewerSrc = useMemo(() => `${fileUrl}#page=${pageNumber}&view=FitH`, [fileUrl, pageNumber]);
 
   useEffect(() => {
+    let cancelled = false;
     setPageNumber(1);
     setLoading(true);
     setError("");
@@ -26,7 +27,27 @@ export function PdfDocumentViewer({ fileUrl, title, downloadName }: PdfDocumentV
       setError("Preview is taking too long. Please use Open Full PDF or Download PDF.");
     }, 15000);
 
+    fetch(fileUrl, { method: "GET", headers: { Range: "bytes=0-4" } })
+      .then((response) => {
+        if (cancelled) return;
+        const contentType = response.headers.get("content-type") || "";
+        if (!response.ok || !contentType.includes("pdf")) {
+          if (loadTimeoutRef.current) window.clearTimeout(loadTimeoutRef.current);
+          loadTimeoutRef.current = null;
+          setLoading(false);
+          setError("This document could not be loaded. Please use Open Full PDF or Download PDF.");
+        }
+      })
+      .catch(() => {
+        if (cancelled) return;
+        if (loadTimeoutRef.current) window.clearTimeout(loadTimeoutRef.current);
+        loadTimeoutRef.current = null;
+        setLoading(false);
+        setError("This document could not be loaded. Please use Open Full PDF or Download PDF.");
+      });
+
     return () => {
+      cancelled = true;
       if (loadTimeoutRef.current) window.clearTimeout(loadTimeoutRef.current);
       loadTimeoutRef.current = null;
     };
